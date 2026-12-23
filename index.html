@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portofolio Digital Ilham. Profesional IT, Analis Data, dan Fasilitator Koding & Kecerdasan Artifisial. Membangun sistem dan berbagi ilmu.">
-    <meta name="keywords" content="Ilham Januar A, IT Professional, Trainer Koding AI, Web Developer, Database Analyst, Portofolio IT, Neo Brutalism">
+    <meta name="keywords" content="Ilham Januar A, IT Professional, Trainer Koding AI, Web Developer, Database Analyst, Portofolio IT, HexaStack Studio">
     <meta name="author" content="Ilham">
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="zfgv_VRp86WMC8lG1JpF6J9lyd7KY8TFt0W3KzH_CVo" />
@@ -12,425 +12,491 @@
     <meta property="og:description" content="Hidup Sekali, Berarti, Lalu Mati. Eksplorasi karya dan perjalanan karir saya di bidang Teknologi dan Pendidikan.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ilhvn-jnrd.github.io/">
-    <title>Ilham Januar A | Retro IT Professional</title>
+    <title>Ilham Januar A. — Systems Engineer & AI Educator</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23141413'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F6F5F0' font-family='monospace' font-weight='bold' font-size='14'>IJ</text></svg>">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
-        
-        body { 
-            font-family: 'Space Grotesk', sans-serif; 
-            scroll-behavior: smooth; 
-            background-color: #f4f0ea; /* Warna kertas koran retro */
-            color: #111;
-            cursor: crosshair;
+        :root {
+            --bg: #F6F5F0;
+            --surface: #FFFFFF;
+            --surface-alt: #EDEAE2;
+            --ink: #141413;
+            --muted: #5C5B54;
+            --border: #D9D6CE;
+            --border-strong: #141413;
+            --accent: #1644D1;
+            --accent-soft: #E8EEFC;
+            --grid-line: rgba(20, 20, 19, 0.045);
         }
-        a, button {
-            cursor: pointer;
+        html.dark {
+            --bg: #111110;
+            --surface: #181816;
+            --surface-alt: #21211E;
+            --ink: #F2F1EC;
+            --muted: #9C9A90;
+            --border: #2C2C28;
+            --border-strong: #F2F1EC;
+            --accent: #668EFF;
+            --accent-soft: #1B2748;
+            --grid-line: rgba(242, 241, 236, 0.04);
         }
-        .font-mono { font-family: 'Space Mono', monospace; }
-        
-        /* Neo-Brutalism Shadow Class */
-        .brutal-shadow {
-            box-shadow: 6px 6px 0px 0px rgba(17,17,17,1);
+
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg);
+            color: var(--ink);
+            transition: background-color 0.25s ease, color 0.25s ease;
         }
-        .brutal-shadow-hover:hover {
-            transform: translate(4px, 4px);
-            box-shadow: 2px 2px 0px 0px rgba(17,17,17,1);
+        .font-mono { font-family: 'IBM Plex Mono', monospace; }
+
+        .bg-grid-paper {
+            background-image:
+                linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+            background-size: 40px 40px;
         }
-        .brutal-shadow-button:active {
-            transform: translate(6px, 6px);
-            box-shadow: 0px 0px 0px 0px rgba(17,17,17,1);
+
+        .surface { background-color: var(--surface); border-color: var(--border); }
+        .surface-alt { background-color: var(--surface-alt); border-color: var(--border); }
+        .border-hairline { border-color: var(--border); }
+        .text-muted { color: var(--muted); }
+        .text-accent { color: var(--accent); }
+        .bg-accent { background-color: var(--accent); }
+        .bg-accent-soft { background-color: var(--accent-soft); }
+
+        .card-interactive {
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
         }
-        
-        /* Marquee bergaya TV tabung lama */
-        .retro-marquee {
-            border-top: 4px solid #111;
-            border-bottom: 4px solid #111;
-            background-color: #ffc900;
-            padding: 8px 0;
-            font-family: 'Space Mono', monospace;
-            font-weight: 700;
-            text-transform: uppercase;
+        .card-interactive:hover {
+            border-color: var(--border-strong);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.14);
         }
-        /* Animasi Melayang (Motion Design: Staggered Floating) */
-        @keyframes float-brutal {
-            0%, 100% {
-                transform: translate(0, 0);
-                box-shadow: 6px 6px 0px 0px rgba(17,17,17,1);
-            }
-            50% {
-                transform: translate(-4px, -8px); 
-                box-shadow: 10px 14px 0px 0px rgba(17,17,17,1); 
-            }
+
+        .filter-btn {
+            border: 1px solid var(--border);
+            color: var(--muted);
+            background-color: var(--surface);
+            transition: all 0.15s ease;
         }
-        .animate-float {
-            animation: float-brutal 4s ease-in-out infinite;
+        .filter-btn:hover {
+            border-color: var(--border-strong);
+            color: var(--ink);
         }
-        .animate-float:hover {
-            animation-play-state: paused;
+        .filter-btn.active {
+            background-color: var(--ink);
+            color: var(--bg);
+            border-color: var(--ink);
         }
-        
+
+        .console-tab {
+            border-bottom: 2px solid transparent;
+            color: var(--muted);
+            transition: all 0.15s ease;
+        }
+        .console-tab.active {
+            color: var(--ink);
+            border-bottom-color: var(--accent);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: var(--bg); }
+        ::-webkit-scrollbar-thumb { background: var(--border); }
+        ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
     </style>
-  
-    <style>
-        body.mode-kalem {
-            background-color: #0f172a !important; /* Biru Malam Gelap */
-            color: #cbd5e1 !important;
-            transition: all 0.8s ease-in-out;
-        }
-        /* Mengubah background terang jadi gelap */
-        body.mode-kalem .bg-white, body.mode-kalem .bg-\[\#f4f0ea\] {
-            background-color: #1e293b !important;
-            border-color: #334155 !important;
-        }
-        /* Melembutkan border hitam tebal */
-        body.mode-kalem .border-black, body.mode-kalem .border-4, body.mode-kalem .border-2 {
-            border-color: #334155 !important;
-        }
-        /* Meredam warna Neon Brutalism menjadi Muted Dark */
-        body.mode-kalem .bg-\[\#ffc900\], body.mode-kalem .bg-\[\#00e5ff\], body.mode-kalem .bg-\[\#ff90e8\], body.mode-kalem .bg-\[\#b8e829\] {
-            background-color: #334155 !important;
-            color: #94a3b8 !important;
-            border-color: #475569 !important;
-        }
-        /* Menyihir Hard Shadow brutal menjadi Soft Glow elegan */
-        body.mode-kalem .brutal-shadow {
-            box-shadow: 0px 10px 25px rgba(0,0,0,0.5) !important;
-            transform: none !important;
-        }
-        /* Menyesuaikan warna teks */
-        body.mode-kalem .text-black, body.mode-kalem p, body.mode-kalem h1, body.mode-kalem h2, body.mode-kalem h3 {
-            color: #e2e8f0 !important;
-        }
-        body.mode-kalem .retro-marquee {
-            background-color: #1e293b !important;
-            border-color: #334155 !important;
-            color: #64748b !important;
-        }
-    </style>
-    
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💾</text></svg>">
 </head>
-<body class="selection:bg-[#ff90e8] selection:text-black">
+<body class="antialiased selection:bg-[#1644D1] selection:text-white">
 
     <!-- ================= NAVBAR ================= -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#f4f0ea] border-b-4 border-black">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="text-2xl font-black tracking-tighter uppercase">
-                ILHVN<span class="bg-[#00e5ff] px-1 border-2 border-black ml-1 brutal-shadow">JNRD</span>
+    <header class="sticky top-0 z-40 border-b border-hairline backdrop-blur-md" style="background-color: color-mix(in srgb, var(--bg) 88%, transparent);">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-2.5 group">
+                <span class="w-7 h-7 flex items-center justify-center font-mono text-xs font-semibold tracking-tighter" style="background-color: var(--ink); color: var(--bg);">IJ</span>
+                <span class="font-bold tracking-tight text-sm sm:text-base">ilhvn<span class="text-accent">.jnrd</span></span>
             </a>
-            
-            <div class="hidden md:flex gap-8 text-base font-bold font-mono">
-                <a href="index.html#proyek" class="hover:bg-[#ffc900] px-2 border-2 border-transparent hover:border-black transition-colors">/KARYA</a>
-                <a href="index.html#pengalaman" class="hover:bg-[#ff90e8] px-2 border-2 border-transparent hover:border-black transition-colors">/PENGALAMAN</a>
-                <a href="index.html#sertifikasi" class="hover:bg-[#00e5ff] px-2 border-2 border-transparent hover:border-black transition-colors">/SERTIFIKASI</a>
-                <a href="manual.html" class="hover:bg-[#b8e829] px-2 border-2 border-transparent hover:border-black transition-colors">/MANUAL</a>
-                <a href="ar-rahman.html" class="hover:bg-[#ff90e8] px-2 border-2 border-transparent hover:border-black transition-colors">/REFLEKSI</a>
+
+            <nav class="hidden lg:flex items-center gap-7 font-mono text-xs tracking-wide text-muted">
+                <a href="#proyek" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">01</span>KARYA</a>
+                <a href="#pengalaman" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">02</span>PENGALAMAN</a>
+                <a href="#sertifikasi" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">03</span>SERTIFIKASI</a>
+                <a href="manual.html" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">04</span>MANUAL</a>
+                <a href="ar-rahman.html" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">05</span>REFLEKSI</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <!-- Command Palette Trigger -->
+                <button onclick="openCommandPalette()" class="hidden sm:inline-flex items-center gap-2 px-2.5 py-1.5 border border-hairline surface font-mono text-xs text-muted hover:text-[var(--ink)] hover:border-[var(--border-strong)] transition-colors" title="Buka Navigasi Cepat (Ctrl+K)">
+                    <span>Cari</span>
+                    <kbd class="px-1 py-0.5 text-[10px] surface-alt border border-hairline">⌘K</kbd>
+                </button>
+
+                <!-- Theme Toggle -->
+                <button id="themeToggle" onclick="toggleTheme()" class="w-9 h-9 flex items-center justify-center border border-hairline surface text-muted hover:text-[var(--ink)] hover:border-[var(--border-strong)] transition-colors" title="Ganti Mode Siang/Malam" aria-label="Ganti Tema">
+                    <svg id="iconSun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+                    <svg id="iconMoon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+
+                <!-- Download CV -->
+                <a href="cv.pdf" target="_blank" class="px-3.5 py-2 font-mono text-xs font-medium tracking-wide flex items-center gap-2 transition-opacity hover:opacity-85" style="background-color: var(--ink); color: var(--bg);">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+                    <span>CV</span>
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button onclick="toggleMobileMenu()" class="lg:hidden w-9 h-9 flex items-center justify-center border border-hairline surface" aria-label="Menu Navigasi">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
             </div>
-
-            <a href="cv.pdf" target="_blank" class="px-5 py-2 bg-[#b8e829] border-4 border-black font-bold font-mono text-sm brutal-shadow brutal-shadow-hover brutal-shadow-button transition-all flex items-center gap-2 uppercase">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-                Unduh CV
-            </a>
         </div>
-    </nav>
 
-    <!-- ================= MARQUEE ================= -->
-    <div class="mt-[84px] retro-marquee flex overflow-hidden">
-        <marquee scrollamount="8">
-            <span class="mx-4">+++ SYSTEM ONLINE +++ HEXASTACK STUDIO +++ IT PROFESSIONAL +++ TRAINER KODING & AI +++ DATABASE ANALYST +++ SYSTEM ONLINE +++</span>
-        </marquee>
-    </div>
-
-    <!-- ================= TECH STACK ================= -->
-    <div class="py-16 border-b-4 border-black bg-white relative overflow-hidden flex flex-col items-center justify-center min-h-[350px]">
-        <div class="absolute inset-0 opacity-[0.10] bg-[radial-gradient(#111_2px,transparent_2px)] [background-size:16px_16px]"></div>
-        
-        <p class="font-mono font-bold text-sm bg-black text-white px-3 py-1 mb-12 relative z-10 border-2 border-black brutal-shadow transform -rotate-2">
-            [ TECH_STACK ]
-        </p>
-
-        <!-- Area Motion Design (Melayang Bergantian) -->
-        <div class="flex flex-wrap justify-center gap-6 px-6 relative z-10 max-w-5xl font-mono font-bold text-lg md:text-xl uppercase">
-            <!-- Baris Atas -->
-            <span class="animate-float bg-[#00e5ff] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 0.0s;">Laravel</span>
-            <span class="animate-float bg-[#ff90e8] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 0.2s;">Filament</span>
-            <span class="animate-float bg-[#b8e829] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 0.4s;">Python</span>
-            <span class="animate-float bg-white px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 0.6s;">Database System</span>
-            
-            <!-- Baris Tengah -->
-            <span class="animate-float bg-[#ffc900] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 0.8s;">Generative AI</span>
-            <span class="animate-float bg-[#00e5ff] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 1.0s;">Tailwind CSS</span>
-            <span class="animate-float bg-[#ff90e8] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 1.2s;">REST API</span>
-            <span class="animate-float bg-[#b8e829] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 1.4s;">React</span>
-            
-            <!-- Baris Bawah -->
-            <span class="animate-float bg-white px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 1.6s;">Vue.js</span>
-            <span class="animate-float bg-[#ffc900] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 1.8s;">Node.js</span>
-            <span class="animate-float bg-[#00e5ff] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 2.0s;">Mobile Dev</span>
-            <span class="animate-float bg-[#ff90e8] px-6 py-3 border-4 border-black cursor-default text-black" style="animation-delay: 2.2s;">System Architecture</span>
+        <!-- Mobile Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-hairline surface px-5 py-4">
+            <div class="flex flex-col gap-3 font-mono text-xs">
+                <a href="#proyek" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>01 / KARYA</span><span>→</span></a>
+                <a href="#pengalaman" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>02 / PENGALAMAN</span><span>→</span></a>
+                <a href="#sertifikasi" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>03 / SERTIFIKASI</span><span>→</span></a>
+                <a href="manual.html" class="py-1.5 flex justify-between border-b border-hairline"><span>04 / MANUAL BOOK</span><span>→</span></a>
+                <a href="ar-rahman.html" class="py-1.5 flex justify-between"><span>05 / REFLEKSI</span><span>→</span></a>
+            </div>
         </div>
-    </div>
+    </header>
 
     <!-- ================= HERO SECTION ================= -->
-    <div class="min-h-[85vh] flex flex-col justify-center items-center text-center lg:text-left px-6 relative overflow-hidden py-16">
-        
-        <div class="absolute inset-0 opacity-[0.15] bg-[linear-gradient(#111_1px,transparent_1px),linear-gradient(90deg,#111_1px,transparent_1px)] [background-size:32px_32px]"></div>
-
-        <div class="relative z-10 max-w-7xl mx-auto w-full flex flex-col lg:flex-row items-center justify-between gap-16 lg:gap-8">
-            
-            <!-- Kolom Kiri: Teks -->
-            <div class="w-full lg:w-3/5 flex flex-col items-center lg:items-start">
-                
-                <p class="font-mono font-bold tracking-widest uppercase mb-6 px-4 py-1 bg-[#111] text-white inline-block border-2 border-black">
-                    > user: Jnxr.
-                </p>
-                
-                <h1 class="text-5xl md:text-7xl font-black tracking-tight mb-8 leading-[1.1] lg:leading-tight">
-                    Hidup Sekali, <br class="hidden lg:block">
-                    <span class="bg-[#00e5ff] px-2 py-1 border-4 border-black brutal-shadow box-decoration-clone inline-block transform -rotate-2">Berarti</span> <br>
-                    <span class="bg-[#ff90e8] px-2 py-1 border-4 border-black brutal-shadow box-decoration-clone inline-block transform rotate-2 mt-4">Lalu Mati</span>
-                </h1>
-                
-                <p class="text-lg md:text-xl text-black mb-10 font-medium leading-relaxed max-w-2xl bg-white p-6 border-4 border-black brutal-shadow font-mono text-left">
-                    $ > Halo, saya Ilham. Sehari-hari aktif merancang aplikasi dan mengelola basis data, sekaligus bersemangat membantu rekan pendidik memanfaatkan Koding & Kecerdasan Artifisial.
-                </p>
-                
-                <div class="flex gap-6 flex-wrap justify-center lg:justify-start">
-                    <a href="#proyek" class="px-8 py-4 bg-[#ffc900] text-black border-4 border-black font-black uppercase tracking-wider brutal-shadow brutal-shadow-hover brutal-shadow-button transition-all">Lihat Karya_</a>
-                    <a href="#kontak" class="px-8 py-4 bg-white text-black border-4 border-black font-black uppercase tracking-wider brutal-shadow brutal-shadow-hover brutal-shadow-button transition-all">Sapa Saya_</a>
+    <section class="relative border-b border-hairline bg-grid-paper overflow-hidden">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 lg:py-24">
+            <!-- Status Meta Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-8 mb-10 border-b border-hairline font-mono text-xs text-muted">
+                <div class="flex items-center gap-2.5">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-600"></span>
+                    </span>
+                    <span>STATUS: TERSEDIA UNTUK KOLABORASI</span>
                 </div>
-
+                <div class="flex items-center gap-4">
+                    <span>JAKARTA, ID</span>
+                    <span class="opacity-40">|</span>
+                    <span id="liveClock">--:--:-- WIB</span>
+                </div>
             </div>
 
-            <!-- Kolom Kanan: Spirit Animal SVG Code -->
-            <div class="w-full lg:w-2/5 flex justify-center lg:justify-end items-center">
-                <div class="relative w-72 h-72 md:w-96 md:h-96 group">
-                    <div class="absolute inset-0 bg-[#b8e829] border-4 border-black brutal-shadow transform translate-x-6 translate-y-6"></div>
-                    
-                    <div class="absolute inset-0 bg-white border-4 border-black p-6 flex flex-col items-center justify-center group-hover:-translate-y-2 group-hover:translate-x-2 transition-transform duration-300">
-                        
-                        <!-- Gambar SVG Cyber-Owl -->
-                        <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" stroke="#111">
-                            <rect x="10" y="40" width="15" height="35" fill="#ff90e8" stroke-width="4"/>
-                            <rect x="75" y="40" width="15" height="35" fill="#ff90e8" stroke-width="4"/>
-                            <rect x="35" y="80" width="8" height="10" fill="#ffc900" stroke-width="4"/>
-                            <rect x="57" y="80" width="8" height="10" fill="#ffc900" stroke-width="4"/>
-                            <rect x="25" y="30" width="50" height="50" fill="#00e5ff" stroke-width="4"/>
-                            <polygon points="25,30 40,30 25,10" fill="#ffc900" stroke-width="4"/>
-                            <polygon points="75,30 60,30 75,10" fill="#ffc900" stroke-width="4"/>
-                            <rect x="32" y="42" width="14" height="14" fill="#fff" stroke-width="4"/>
-                            <rect x="54" y="42" width="14" height="14" fill="#fff" stroke-width="4"/>
-                            <rect x="37" y="47" width="4" height="4" fill="#111"/>
-                            <rect x="59" y="47" width="4" height="4" fill="#111"/>
-                            <polygon points="45,62 55,62 50,72" fill="#ffc900" stroke-width="4"/>
-                        </svg>
-                        
-                        <p class="font-mono font-bold text-xs mt-4 bg-black text-white px-2 py-1 uppercase">Spirit: Cyber-Owl</p>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start">
+                <!-- Left Column: Identity & Statement -->
+                <div class="lg:col-span-7">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 mb-6 border border-hairline surface font-mono text-xs text-muted">
+                        <span class="text-accent font-semibold">JNXR</span>
+                        <span class="opacity-40">/</span>
+                        <span>ILHAM JANUAR AMINUDIN</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] mb-6">
+                        Hidup Sekali,<br>
+                        <span class="text-accent">Berarti</span> Lalu Mati.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl mb-8">
+                        Halo, saya Ilham. Sehari-hari aktif merancang aplikasi dan mengelola basis data, sekaligus bersemangat membantu rekan pendidik memanfaatkan <strong class="text-[var(--ink)] font-semibold">Koding &amp; Kecerdasan Artifisial</strong>.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3 mb-12">
+                        <a href="#proyek" class="px-6 py-3 font-mono text-xs font-semibold tracking-wider uppercase transition-opacity hover:opacity-90 flex items-center gap-2" style="background-color: var(--ink); color: var(--bg);">
+                            <span>Eksplorasi Karya</span>
+                            <span>↓</span>
+                        </a>
+                        <a href="manual.html" class="px-6 py-3 border border-hairline surface font-mono text-xs font-semibold tracking-wider uppercase hover:border-[var(--border-strong)] transition-colors">
+                            Baca User Manual
+                        </a>
+                        <a href="#kontak" class="px-5 py-3 font-mono text-xs font-medium text-muted hover:text-[var(--ink)] transition-colors">
+                            Hubungi Saya →
+                        </a>
+                    </div>
+
+                    <!-- Concrete Metrics Strip -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-hairline">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">72+</p>
+                            <p class="font-mono text-[11px] text-muted mt-1 uppercase">Database LKMS/BMT</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">9+</p>
+                            <p class="font-mono text-[11px] text-muted mt-1 uppercase">Sistem Produksi</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">2018</p>
+                            <p class="font-mono text-[11px] text-muted mt-1 uppercase">Aktif di Industri IT</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Engineering Console -->
+                <div class="lg:col-span-5">
+                    <div class="border border-hairline surface shadow-sm">
+                        <!-- Console Window Header -->
+                        <div class="px-4 py-2.5 border-b border-hairline surface-alt flex items-center justify-between">
+                            <div class="flex items-center gap-4 font-mono text-xs">
+                                <button onclick="switchConsoleTab('profile')" id="tab-profile" class="console-tab active pb-1 font-medium">profile.json</button>
+                                <button onclick="switchConsoleTab('stack')" id="tab-stack" class="console-tab pb-1 font-medium">stack.yml</button>
+                                <button onclick="switchConsoleTab('terminal')" id="tab-terminal" class="console-tab pb-1 font-medium">terminal_</button>
+                            </div>
+                            <span class="font-mono text-[10px] text-muted hidden sm:inline">UTF-8</span>
+                        </div>
+
+                        <!-- Tab 1: profile.json -->
+                        <div id="panel-profile" class="p-5 font-mono text-xs leading-relaxed overflow-x-auto min-h-[300px]">
+<pre class="text-[var(--ink)]"><span class="text-muted">01</span>  {
+<span class="text-muted">02</span>    <span class="text-accent">"nama"</span>: "Ilham Januar Aminudin",
+<span class="text-muted">03</span>    <span class="text-accent">"peran"</span>: [
+<span class="text-muted">04</span>      "Founder &amp; Tech Lead @ HexaStack Studio",
+<span class="text-muted">05</span>      "IT Professional &amp; Database Analyst",
+<span class="text-muted">06</span>      "Trainer Koding &amp; AI"
+<span class="text-muted">07</span>    ],
+<span class="text-muted">08</span>    <span class="text-accent">"fokus"</span>: "Arsitektur Web, Data &amp; EdTech",
+<span class="text-muted">09</span>    <span class="text-accent">"prinsip"</span>: "Terstruktur, Presisi, Tepat Waktu",
+<span class="text-muted">10</span>    <span class="text-accent">"manual"</span>: <a href="manual.html" class="underline text-accent">"/manual.html"</a>
+<span class="text-muted">11</span>  }</pre>
+                        </div>
+
+                        <!-- Tab 2: stack.yml -->
+                        <div id="panel-stack" class="hidden p-5 font-mono text-xs leading-relaxed min-h-[300px]">
+                            <p class="text-muted mb-3"># Kapabilitas &amp; Ekosistem Teknis</p>
+                            <div class="space-y-3">
+                                <div>
+                                    <span class="text-accent font-semibold">backend_data:</span>
+                                    <div class="flex flex-wrap gap-1.5 mt-1.5">
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Laravel</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Filament</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Python</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Node.js</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">REST API</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Database System</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="text-accent font-semibold">frontend_mobile:</span>
+                                    <div class="flex flex-wrap gap-1.5 mt-1.5">
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Tailwind CSS</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">React</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Vue.js</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Mobile Dev</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="text-accent font-semibold">intelligence_arch:</span>
+                                    <div class="flex flex-wrap gap-1.5 mt-1.5">
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Generative AI</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">System Architecture</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 3: Interactive CLI Terminal -->
+                        <div id="panel-terminal" class="hidden p-5 font-mono text-xs min-h-[300px] flex flex-col justify-between">
+                            <div id="termOutput" class="space-y-2 mb-4 max-h-[210px] overflow-y-auto pr-1">
+                                <p class="text-muted">IlhamOS v2.6 — Ketik <span class="text-accent font-semibold">help</span> atau klik perintah cepat di bawah.</p>
+                            </div>
+                            <div>
+                                <div class="flex flex-wrap gap-1.5 mb-3">
+                                    <button onclick="runCommand('whoami')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">whoami</button>
+                                    <button onclick="runCommand('stack')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">stack</button>
+                                    <button onclick="runCommand('projects')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">projects</button>
+                                    <button onclick="runCommand('contact')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">contact</button>
+                                    <button onclick="runCommand('clear')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">clear</button>
+                                </div>
+                                <form onsubmit="handleTerminalSubmit(event)" class="flex items-center gap-2 border-t border-hairline pt-3">
+                                    <span class="text-accent font-semibold">$</span>
+                                    <input id="termInput" type="text" autocomplete="off" placeholder="ketik perintah (mis. help)..." class="w-full bg-transparent outline-none text-[var(--ink)] placeholder:text-[var(--muted)]">
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Console Footer -->
+                        <div class="px-4 py-2 border-t border-hairline surface-alt flex items-center justify-between font-mono text-[11px] text-muted">
+                            <span>HexaStack Studio</span>
+                            <button onclick="switchConsoleTab('terminal'); setTimeout(() => document.getElementById('termInput').focus(), 50)" class="text-accent hover:underline">Coba Terminal →</button>
+                        </div>
                     </div>
                 </div>
             </div>
-
         </div>
-    </div>
+    </section>
 
-    <!-- ================= KARYA / PROYEK ================= -->
-    <section id="proyek" class="py-24 px-6 border-t-4 border-black bg-white relative">
-        <div class="max-w-7xl mx-auto relative z-10">
-            <h2 class="text-4xl md:text-6xl font-black mb-16 uppercase text-center leading-[4rem] md:leading-normal">
-                <span class="bg-[#b8e829] px-4 py-2 border-4 border-black brutal-shadow box-decoration-clone">Sistem & Aplikasi</span>
-            </h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-                
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#ffc900] border-4 border-black text-6xl">
-                        🎫
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">Ticketing System</h3>
-                    <p class="font-mono font-bold text-sm mb-4 bg-[#00e5ff] text-black border-2 border-black px-2 py-1 inline-block w-max">tickets.pinbuk.id</p>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Sistem layanan pelanggan berbasis tiket terintegrasi WhatsApp, dilengkapi panel admin untuk kontrol resolusi komplain efisien.</p>
+    <!-- ================= TECH CAPABILITIES STRIP ================= -->
+    <section class="border-b border-hairline surface">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-6 flex flex-col md:flex-row md:items-center gap-4">
+            <span class="font-mono text-xs font-semibold uppercase tracking-wider text-muted shrink-0">Core Stack</span>
+            <div class="flex flex-wrap gap-2 font-mono text-xs">
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Laravel</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Filament</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Python</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Database System</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Generative AI</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Tailwind CSS</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">REST API</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">React</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Vue.js</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Node.js</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">Mobile Dev</span>
+                <span class="px-2.5 py-1 border border-hairline surface-alt">System Architecture</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROYEK / KARYA ================= -->
+    <section id="proyek" class="py-20 lg:py-24 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <p class="font-mono text-xs text-accent font-semibold tracking-wider uppercase mb-2">01 / Arsip Produksi</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Sistem &amp; Aplikasi</h2>
                 </div>
 
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#00e5ff] border-4 border-black text-6xl">
-                        🎓
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">Learning Management</h3>
-                    <a href="https://institute.pinbuk.id" target="_blank" class="font-mono font-bold text-sm mb-4 bg-[#ff90e8] text-black border-2 border-black px-2 py-1 inline-flex items-center gap-2 w-max hover:bg-black hover:text-white transition-colors">
-                        institute.pinbuk.id ↗
-                    </a>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Platform LMS untuk kursus online dan offline, mendukung ekosistem pendidikan digital dengan integrasi payment gateway.</p>
+                <!-- Interactive Category Filter -->
+                <div class="flex flex-wrap gap-2 font-mono text-xs" id="projectFilters">
+                    <button onclick="filterProjects('all', this)" class="filter-btn active px-3.5 py-2">Semua (9)</button>
+                    <button onclick="filterProjects('enterprise', this)" class="filter-btn px-3.5 py-2">Enterprise &amp; BMT (5)</button>
+                    <button onclick="filterProjects('edtech', this)" class="filter-btn px-3.5 py-2">EdTech &amp; AI (3)</button>
+                    <button onclick="filterProjects('logistics', this)" class="filter-btn px-3.5 py-2">Logistik (1)</button>
                 </div>
+            </div>
 
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#b8e829] border-4 border-black text-6xl">
-                        📊
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">Performance Dashboard</h3>
-                    <p class="font-mono font-bold text-sm mb-4 bg-[#ffc900] text-black border-2 border-black px-2 py-1 inline-block w-max">kinerja.pinbuk.id</p>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Sistem pelacakan kinerja personel lembaga. Mendukung penginputan metrik OKR (Objectives and Key Results) secara real-time.</p>
-                </div>
-
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#ff90e8] border-4 border-black text-6xl">
-                        👥
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">Affiliate Database</h3>
-                    <p class="font-mono font-bold text-sm mb-4 bg-[#b8e829] text-black border-2 border-black px-2 py-1 inline-block w-max">sahabat.pinbuk.id</p>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Sistem basis data terpusat untuk mendata, memetakan, dan mengelola informasi kader serta entitas afiliasi lembaga.</p>
-                </div>
-
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#ffc900] border-4 border-black text-6xl">
-                        📝
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">Evaluation Portal</h3>
-                    <p class="font-mono font-bold text-sm mb-4 bg-[#ff90e8] text-black border-2 border-black px-2 py-1 inline-block w-max">feedback.pinbuk.id</p>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Sistem penilaian digital khusus untuk mengumpulkan feedback, evaluasi program pelatihan, dan analisis kepuasan peserta otomatis.</p>
-                </div>
-
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#00e5ff] border-4 border-black text-6xl">
-                        💰
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">Finance Uploader</h3>
-                    <p class="font-mono font-bold text-sm mb-4 bg-[#00e5ff] text-black border-2 border-black px-2 py-1 inline-block w-max">finance.pinbuk.id</p>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Platform operasional keuangan yang memudahkan alur kerja sistematis untuk unggah, catat, dan verifikasi bukti pembayaran.</p>
-                </div>
-
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#b8e829] border-4 border-black text-6xl">
-                        🕌
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">Muslim Daily App</h3>
-                    <a href="https://yaumiyah.pinbuk.id" target="_blank" class="font-mono font-bold text-sm mb-4 bg-[#ffc900] text-black border-2 border-black px-2 py-1 inline-flex items-center gap-2 w-max hover:bg-black hover:text-white transition-colors">
-                        yaumiyah.pinbuk.id ↗
-                    </a>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Aplikasi pencatatan produktivitas dan pelacakan rutinitas harian (yaumiyah) untuk monitoring aktivitas spiritual terstruktur.</p>
-                </div>
-
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#ff90e8] border-4 border-black text-6xl">
-                        🤖
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">Kids Educational AI</h3>
-                    <a href="https://chatbot-anak.vercel.app/" target="_blank" class="font-mono font-bold text-sm mb-4 bg-[#b8e829] text-black border-2 border-black px-2 py-1 inline-flex items-center gap-2 w-max hover:bg-black hover:text-white transition-colors">
-                        chatbot-anak ↗
-                    </a>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Asisten chatbot cerdas berbasis AI yang dirancang khusus untuk menciptakan lingkungan belajar interaktif bagi anak-anak.</p>
-                </div>
-
-                <div class="bg-[#f4f0ea] p-6 border-4 border-black brutal-shadow brutal-shadow-hover transition-all flex flex-col group">
-                    <div class="w-full h-32 mb-6 flex items-center justify-center bg-[#00e5ff] border-4 border-black text-6xl">
-                        🚢
-                    </div>
-                    <h3 class="text-2xl font-black mb-2 uppercase">IDD Translink Portal</h3>
-                    <a href="https://iddtranslink.com" target="_blank" class="font-mono font-bold text-sm mb-4 bg-[#ff90e8] text-black border-2 border-black px-2 py-1 inline-flex items-center gap-2 w-max hover:bg-black hover:text-white transition-colors">
-                        iddtranslink.com ↗
-                    </a>
-                    <p class="text-black font-medium text-sm leading-relaxed border-t-4 border-black pt-4 mt-auto">Portal Company Profile penyedia logistik internasional. Dilengkapi modul jadwal layanan Export/Import & showcase Logistik Halal.</p>
-                </div>
-
+            <div id="projectGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Rendered cleanly via JS for filter & modal inspection -->
             </div>
         </div>
     </section>
 
     <!-- ================= PENGALAMAN ================= -->
-    <section id="pengalaman" class="py-24 px-6 border-t-4 border-black bg-[#ffc900]">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-4xl md:text-6xl font-black mb-16 uppercase text-center text-black">
-                <span class="bg-white px-4 py-2 border-4 border-black brutal-shadow inline-block transform rotate-1">Jejak Profesional</span>
-            </h2>
-            
-            <div class="space-y-10">
-                <div class="bg-white p-8 border-4 border-black brutal-shadow flex flex-col md:flex-row gap-8 items-start">
-                    <div class="w-20 h-20 bg-black text-white text-4xl flex items-center justify-center border-4 border-black shrink-0 font-black">
-                        H
-                    </div>
-                    <div>
-                        <h3 class="text-3xl font-black text-black uppercase mb-2">Founder & Tech Lead</h3>
-                        <p class="font-mono font-bold text-sm mb-4 bg-[#00e5ff] px-2 py-1 inline-block border-2 border-black">HexaStack Studio | 2024 - Saat Ini</p>
-                        <p class="text-black font-medium leading-relaxed">Mendirikan dan mengelola studio pengembangan perangkat lunak independen. Merancang arsitektur sistem, mengelola basis data, dan mengeksekusi berbagai solusi IT terintegrasi untuk klien B2B.</p>
-                    </div>
-                </div>
-
-                <div class="bg-white p-8 border-4 border-black brutal-shadow flex flex-col md:flex-row gap-8 items-start">
-                    <div class="w-20 h-20 bg-[#ff90e8] border-4 border-black text-4xl flex items-center justify-center shrink-0">
-                        👨‍🏫
-                    </div>
-                    <div>
-                        <h3 class="text-3xl font-black text-black uppercase mb-2">Trainer Koding & AI</h3>
-                        <p class="font-mono font-bold text-sm mb-4 bg-[#b8e829] px-2 py-1 inline-block border-2 border-black">LPD Yayasan Pinbuk Indonesia | Jul 2025 - Nov 2025</p>
-                        <p class="text-black font-medium leading-relaxed">Mengajar kurikulum Koding dan AI kepada guru-guru. Memimpin evaluasi pembelajaran secara blended (In 1, On-the-Job Training, In 2) untuk meningkatkan kualitas instruksional.</p>
+    <section id="pengalaman" class="py-20 lg:py-24 border-b border-hairline surface">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-4">
+                    <div class="lg:sticky lg:top-24">
+                        <p class="font-mono text-xs text-accent font-semibold tracking-wider uppercase mb-2">02 / Rekam Jejak</p>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">Jejak Profesional</h2>
+                        <p class="text-sm text-muted leading-relaxed mb-6">
+                            Perjalanan membangun infrastruktur data keuangan syariah, memimpin pengembangan perangkat lunak B2B, hingga membina kompetensi Koding &amp; AI bagi pendidik.
+                        </p>
+                        <a href="cv.pdf" target="_blank" class="inline-flex items-center gap-2 font-mono text-xs font-semibold text-accent hover:underline">
+                            <span>Unduh Resume Lengkap (PDF)</span>
+                            <span>↗</span>
+                        </a>
                     </div>
                 </div>
 
-                <div class="bg-white p-8 border-4 border-black brutal-shadow flex flex-col md:flex-row gap-8 items-start">
-                    <div class="w-20 h-20 bg-[#00e5ff] border-4 border-black text-4xl flex items-center justify-center shrink-0">
-                        💻
-                    </div>
-                    <div>
-                        <h3 class="text-3xl font-black text-black uppercase mb-2">IT Pro & Database Analyst</h3>
-                        <p class="font-mono font-bold text-sm mb-4 bg-[#ffc900] px-2 py-1 inline-block border-2 border-black">Yayasan Pinbuk Indonesia | Aug 2019 - Saat Ini</p>
-                        <p class="text-black font-medium leading-relaxed">Mengelola dan menganalisis 72 database institusi keuangan syariah (LKMS/BMT) di seluruh Indonesia. Konsultasi aplikasi keuangan & mementori UMKM dalam Digital Marketing.</p>
-                    </div>
-                </div>
+                <div class="lg:col-span-8 divide-y divide-[var(--border)] border-t border-b border-hairline">
+                    <!-- Item 1 -->
+                    <article class="py-8 group">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Founder &amp; Tech Lead</h3>
+                            <span class="font-mono text-xs text-muted">2024 — Saat Ini</span>
+                        </div>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">HexaStack Studio</p>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Mendirikan dan mengelola studio pengembangan perangkat lunak independen. Merancang arsitektur sistem, mengelola basis data, dan mengeksekusi berbagai solusi IT terintegrasi untuk klien B2B.
+                        </p>
+                    </article>
 
-                <div class="bg-white p-8 border-4 border-black brutal-shadow flex flex-col md:flex-row gap-8 items-start">
-                    <div class="w-20 h-20 bg-[#b8e829] border-4 border-black text-4xl flex items-center justify-center shrink-0">
-                        🌐
-                    </div>
-                    <div>
-                        <h3 class="text-3xl font-black text-black uppercase mb-2">Database & Network Admin</h3>
-                        <p class="font-mono font-bold text-sm mb-4 bg-[#ff90e8] px-2 py-1 inline-block border-2 border-black">PT USSI Solusi Bisnis Komunitas | Mei 2018 - Jul 2019</p>
-                        <p class="text-black font-medium leading-relaxed">Mensetup jaringan infrastruktur aplikasi Mini Bank Sekolah dan mengeksekusi analisis pada 27 database institusi pendidikan dengan perintah SQL untuk pemeliharaan tingkat lanjut.</p>
-                    </div>
+                    <!-- Item 2 -->
+                    <article class="py-8 group">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Trainer Koding &amp; AI</h3>
+                            <span class="font-mono text-xs text-muted">Jul 2025 — Nov 2025</span>
+                        </div>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">LPD Yayasan Pinbuk Indonesia</p>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Mengajar kurikulum Koding dan AI kepada guru-guru. Memimpin evaluasi pembelajaran secara blended (In 1, On-the-Job Training, In 2) untuk meningkatkan kualitas instruksional.
+                        </p>
+                    </article>
+
+                    <!-- Item 3 -->
+                    <article class="py-8 group">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">IT Pro &amp; Database Analyst</h3>
+                            <span class="font-mono text-xs text-muted">Aug 2019 — Saat Ini</span>
+                        </div>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">Yayasan Pinbuk Indonesia</p>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Mengelola dan menganalisis 72 database institusi keuangan syariah (LKMS/BMT) di seluruh Indonesia. Konsultasi aplikasi keuangan serta mementori UMKM dalam Digital Marketing.
+                        </p>
+                    </article>
+
+                    <!-- Item 4 -->
+                    <article class="py-8 group">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Database &amp; Network Admin</h3>
+                            <span class="font-mono text-xs text-muted">Mei 2018 — Jul 2019</span>
+                        </div>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">PT USSI Solusi Bisnis Komunitas</p>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Mensetup jaringan infrastruktur aplikasi Mini Bank Sekolah dan mengeksekusi analisis pada 27 database institusi pendidikan dengan perintah SQL untuk pemeliharaan tingkat lanjut.
+                        </p>
+                    </article>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ================= SERTIFIKASI ================= -->
-    <section id="sertifikasi" class="py-24 px-6 border-t-4 border-black bg-[#ff90e8]">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-4xl md:text-6xl font-black mb-16 uppercase text-center text-black">
-                <span class="bg-white px-4 py-2 border-4 border-black brutal-shadow inline-block transform -rotate-1">Lisensi & Ilmu</span>
-            </h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-                <div class="bg-white p-8 border-4 border-black brutal-shadow">
-                    <h3 class="text-2xl font-black mb-6 uppercase border-b-4 border-black pb-4">Pendidikan Formal</h3>
+    <!-- ================= PENDIDIKAN & SERTIFIKASI ================= -->
+    <section id="sertifikasi" class="py-20 lg:py-24 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="mb-12">
+                <p class="font-mono text-xs text-accent font-semibold tracking-wider uppercase mb-2">03 / Kredensial</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Pendidikan &amp; Sertifikasi</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Education Card -->
+                <div class="lg:col-span-5 border border-hairline surface p-7 flex flex-col justify-between">
                     <div>
-                        <p class="text-2xl font-black">S1 Teknik Informatika</p>
-                        <p class="font-mono font-bold text-lg mt-2 bg-[#ffc900] px-2 py-1 inline-block border-2 border-black">Universitas Indraprasta PGRI</p>
-                        <p class="font-mono mt-4 text-black font-bold">>> Lulus 2024 • GPA: 3.74</p>
+                        <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Pendidikan Formal</span>
+                        <h3 class="text-2xl font-bold mt-3">S1 Teknik Informatika</h3>
+                        <p class="text-sm font-medium text-accent mt-1">Universitas Indraprasta PGRI</p>
+                    </div>
+                    <div class="mt-8 pt-5 border-t border-hairline flex items-center justify-between font-mono text-xs">
+                        <span class="text-muted">LULUS 2024</span>
+                        <span class="px-2.5 py-1 bg-accent-soft text-accent font-semibold">GPA 3.74 / 4.00</span>
                     </div>
                 </div>
 
-                <div class="bg-white p-8 border-4 border-black brutal-shadow">
-                    <h3 class="text-2xl font-black mb-6 uppercase border-b-4 border-black pb-4">Pelatihan & Workshop</h3>
-                    <ul class="space-y-4 font-mono font-bold text-sm">
-                        <li class="flex items-start gap-3 bg-[#ffc900] p-2 border-2 border-black shadow-[2px_2px_0px_0px_rgba(17,17,17,1)] hover:-translate-y-1 hover:translate-x-1 hover:shadow-none transition-all cursor-default">
-                            <span>></span> Vibe Coding Experiment & Community Workshop (2026)
+                <!-- Certifications List -->
+                <div class="lg:col-span-7 border border-hairline surface p-7">
+                    <span class="font-mono text-[11px] uppercase tracking-wider text-muted block mb-5">Pelatihan &amp; Workshop</span>
+                    <ul class="divide-y divide-[var(--border)] text-sm">
+                        <li class="py-3 flex items-baseline justify-between gap-4">
+                            <span class="font-medium">Vibe Coding Experiment &amp; Community Workshop</span>
+                            <span class="font-mono text-xs text-muted shrink-0">2026</span>
                         </li>
-                        <li class="flex items-start gap-3 bg-[#00e5ff] p-2 border-2 border-black shadow-[2px_2px_0px_0px_rgba(17,17,17,1)] hover:-translate-y-1 hover:translate-x-1 hover:shadow-none transition-all cursor-default">
-                            <span>></span> Build with AI Cloud Jakarta Workshop (2026)
+                        <li class="py-3 flex items-baseline justify-between gap-4">
+                            <span class="font-medium">Build with AI Cloud Jakarta Workshop</span>
+                            <span class="font-mono text-xs text-muted shrink-0">2026</span>
                         </li>
-                        <li class="flex items-start gap-3 bg-[#b8e829] p-2 border-2 border-black shadow-[2px_2px_0px_0px_rgba(17,17,17,1)] hover:-translate-y-1 hover:translate-x-1 hover:shadow-none transition-all cursor-default">
-                            <span>></span> Bimtek Guru Koding & AI - KEMENDIKDASMEN (2025)
+                        <li class="py-3 flex items-baseline justify-between gap-4">
+                            <span class="font-medium">Bimtek Guru Koding &amp; AI — KEMENDIKDASMEN</span>
+                            <span class="font-mono text-xs text-muted shrink-0">2025</span>
                         </li>
-                        <li class="flex items-start gap-3 bg-[#ff90e8] p-2 border-2 border-black shadow-[2px_2px_0px_0px_rgba(17,17,17,1)] hover:-translate-y-1 hover:translate-x-1 hover:shadow-none transition-all cursor-default">
-                            <span>></span> DevFest Cloud Jakarta Community Event (2025)
+                        <li class="py-3 flex items-baseline justify-between gap-4">
+                            <span class="font-medium">DevFest Cloud Jakarta Community Event</span>
+                            <span class="font-mono text-xs text-muted shrink-0">2025</span>
                         </li>
-                        <li class="flex items-start gap-3 bg-[#ffc900] p-2 border-2 border-black shadow-[2px_2px_0px_0px_rgba(17,17,17,1)] hover:-translate-y-1 hover:translate-x-1 hover:shadow-none transition-all cursor-default">
-                            <span>></span> Junior Network Administrator Certification (2024)
+                        <li class="py-3 flex items-baseline justify-between gap-4">
+                            <span class="font-medium">Junior Network Administrator Certification</span>
+                            <span class="font-mono text-xs text-muted shrink-0">2024</span>
                         </li>
-                        <li class="flex items-start gap-3 bg-[#00e5ff] p-2 border-2 border-black shadow-[2px_2px_0px_0px_rgba(17,17,17,1)] hover:-translate-y-1 hover:translate-x-1 hover:shadow-none transition-all cursor-default">
-                            <span>></span> Halal Supervisor - Halal Product Assurance (2024)
+                        <li class="py-3 flex items-baseline justify-between gap-4">
+                            <span class="font-medium">Halal Supervisor — Halal Product Assurance</span>
+                            <span class="font-mono text-xs text-muted shrink-0">2024</span>
                         </li>
-                        <li class="flex items-start gap-3 bg-[#b8e829] p-2 border-2 border-black shadow-[2px_2px_0px_0px_rgba(17,17,17,1)] hover:-translate-y-1 hover:translate-x-1 hover:shadow-none transition-all cursor-default">
-                            <span>></span> Cloud Practitioner Essentials - AWS Cloud (2023)
+                        <li class="pt-3 flex items-baseline justify-between gap-4">
+                            <span class="font-medium">Cloud Practitioner Essentials — AWS Cloud</span>
+                            <span class="font-mono text-xs text-muted shrink-0">2023</span>
                         </li>
                     </ul>
                 </div>
@@ -439,53 +505,387 @@
     </section>
 
     <!-- ================= KONTAK ================= -->
-    <section id="kontak" class="py-24 px-6 bg-black text-white relative text-center border-t-4 border-black">
-        <div class="max-w-3xl mx-auto relative z-10">
-            <h2 class="text-4xl md:text-6xl font-black mb-8 uppercase text-white leading-[4rem] md:leading-normal">
-                <span class="bg-[#00e5ff] text-black px-4 py-2 border-4 border-white brutal-shadow box-decoration-clone">Mari Berkolaborasi</span>
-            </h2>
-            <p class="font-mono text-lg mb-12 bg-white text-black p-4 border-4 border-[#ffc900] brutal-shadow inline-block text-left">
-                [INPUT]: Ada ide seru yang ingin dibangun bersama? Atau sekadar ingin bertukar pikiran soal koding, AI, dan pendidikan? Jangan sungkan untuk menyapa saya.
-            </p>
-            <div class="flex flex-col sm:flex-row justify-center gap-6">
-                <a href="https://wa.me/6285172080198" target="_blank" class="px-8 py-4 bg-[#b8e829] text-black border-4 border-white font-black uppercase tracking-wider brutal-shadow brutal-shadow-hover brutal-shadow-button transition-all">
-                    WhatsApp_
-                </a>
-                <a href="mailto:ilhamjanuaraminudin@gmail.com" class="px-8 py-4 bg-[#ff90e8] text-black border-4 border-white font-black uppercase tracking-wider brutal-shadow brutal-shadow-hover brutal-shadow-button transition-all">
-                    Email_
-                </a>
+    <section id="kontak" class="py-20 lg:py-24 surface">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="border border-hairline p-8 sm:p-12 lg:p-16 bg-grid-paper flex flex-col lg:flex-row lg:items-center justify-between gap-10" style="background-color: var(--bg);">
+                <div class="max-w-xl">
+                    <p class="font-mono text-xs text-accent font-semibold tracking-wider uppercase mb-3">04 / Inisiasi Kolaborasi</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">Mari Berkolaborasi.</h2>
+                    <p class="text-sm sm:text-base text-muted leading-relaxed">
+                        Ada sistem yang ingin dibangun bersama, kebutuhan konsultasi arsitektur data, atau ingin berdiskusi soal koding, AI, dan pendidikan? Langsung sapa saya.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0 min-w-[240px]">
+                    <a href="https://wa.me/6285172080198" target="_blank" class="px-6 py-3.5 font-mono text-xs font-semibold tracking-wider uppercase text-center transition-opacity hover:opacity-90" style="background-color: var(--ink); color: var(--bg);">
+                        WhatsApp Langsung ↗
+                    </a>
+                    <div class="flex border border-hairline surface">
+                        <a href="mailto:ilhamjanuaraminudin@gmail.com" class="flex-1 px-4 py-3 font-mono text-xs font-medium text-center hover:text-accent transition-colors">
+                            Kirim Email
+                        </a>
+                        <button onclick="copyEmail()" class="px-3.5 border-l border-hairline font-mono text-xs text-muted hover:text-[var(--ink)] hover:bg-[var(--surface-alt)] transition-colors" title="Salin alamat email">
+                            Salin
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- ================= FOOTER & SCRIPTS ================= -->
-    <footer class="bg-[#f4f0ea] py-6 text-center border-t-4 border-black font-mono font-bold text-sm uppercase">
-        <p>© 2026 Ilham Januar A. | Inspired by Ahmad Rifa'i Rif'an.</p>
+    <!-- ================= FOOTER ================= -->
+    <footer class="border-t border-hairline py-8">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-muted">
+            <p>© 2026 Ilham Januar A. — Inspired by Ahmad Rifa'i Rif'an.</p>
+            <div class="flex items-center gap-6">
+                <a href="manual.html" class="hover:text-[var(--ink)] transition-colors">User Manual</a>
+                <a href="ar-rahman.html" class="hover:text-[var(--ink)] transition-colors">Refleksi</a>
+                <button onclick="openCommandPalette()" class="hover:text-[var(--ink)] transition-colors">⌘K Menu</button>
+            </div>
+        </div>
     </footer>
 
+    <!-- ================= PROJECT DETAIL MODAL ================= -->
+    <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-xs" onclick="if(event.target === this) closeProjectModal()">
+        <div class="w-full max-w-lg border border-[var(--border-strong)] surface p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-start justify-between gap-4 pb-4 mb-5 border-b border-hairline">
+                <div>
+                    <span id="modalIndex" class="font-mono text-xs text-accent font-semibold"></span>
+                    <h3 id="modalTitle" class="text-2xl font-bold mt-1"></h3>
+                </div>
+                <button onclick="closeProjectModal()" class="w-8 h-8 border border-hairline flex items-center justify-center font-mono text-sm text-muted hover:text-[var(--ink)] hover:border-[var(--border-strong)]">✕</button>
+            </div>
+            <div class="space-y-4">
+                <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="px-2 py-0.5 surface-alt border border-hairline" id="modalCategory"></span>
+                    <span class="text-muted" id="modalDomain"></span>
+                </div>
+                <p id="modalDesc" class="text-sm text-muted leading-relaxed"></p>
+                <div class="pt-2">
+                    <p class="font-mono text-[11px] uppercase text-muted mb-2">Highlight Teknis</p>
+                    <div id="modalTags" class="flex flex-wrap gap-1.5 font-mono text-xs"></div>
+                </div>
+            </div>
+            <div id="modalFooter" class="mt-8 pt-4 border-t border-hairline flex justify-end gap-3"></div>
+        </div>
+    </div>
+
+    <!-- ================= COMMAND PALETTE (CTRL+K) ================= -->
+    <div id="cmdPalette" class="fixed inset-0 z-50 hidden items-start justify-center pt-[14vh] px-4 bg-black/50 backdrop-blur-xs" onclick="if(event.target === this) closeCommandPalette()">
+        <div class="w-full max-w-md border border-[var(--border-strong)] surface shadow-2xl overflow-hidden">
+            <div class="flex items-center gap-3 px-4 py-3 border-b border-hairline">
+                <span class="font-mono text-xs text-accent font-semibold">&gt;_</span>
+                <input id="cmdSearch" type="text" placeholder="Cari halaman, aksi, atau kontak..." oninput="renderCommandItems(this.value)" class="w-full bg-transparent text-sm outline-none text-[var(--ink)] placeholder:text-[var(--muted)]">
+                <kbd class="font-mono text-[10px] px-1.5 py-0.5 surface-alt border border-hairline text-muted">ESC</kbd>
+            </div>
+            <div id="cmdList" class="divide-y divide-[var(--border)] max-h-72 overflow-y-auto font-mono text-xs"></div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-4 py-2.5 font-mono text-xs border border-[var(--border-strong)] shadow-lg" style="background-color: var(--ink); color: var(--bg);"></div>
+
+    <!-- ================= SCRIPTS ================= -->
     <script>
-        function setVibeByTime() {
-            const currentHour = new Date().getHours();
-            // Jika jam 18:00 sore sampai jam 05:59 pagi, aktifkan Mode Kalem
-            if (currentHour >= 18 || currentHour < 6) {
-                document.body.classList.add('mode-kalem');
+        // 1. PROJECT DATA
+        const projects = [
+            {
+                id: "01",
+                title: "Ticketing System",
+                domain: "tickets.pinbuk.id",
+                url: null,
+                category: "enterprise",
+                categoryLabel: "Enterprise & BMT",
+                desc: "Sistem layanan pelanggan berbasis tiket terintegrasi WhatsApp, dilengkapi panel admin untuk kontrol resolusi komplain efisien.",
+                tags: ["WhatsApp API", "Helpdesk", "Admin Panel"]
+            },
+            {
+                id: "02",
+                title: "Learning Management",
+                domain: "institute.pinbuk.id",
+                url: "https://institute.pinbuk.id",
+                category: "edtech",
+                categoryLabel: "EdTech & AI",
+                desc: "Platform LMS untuk kursus online dan offline, mendukung ekosistem pendidikan digital dengan integrasi payment gateway.",
+                tags: ["LMS", "Midtrans", "Blended Learning"]
+            },
+            {
+                id: "03",
+                title: "Performance Dashboard",
+                domain: "kinerja.pinbuk.id",
+                url: null,
+                category: "enterprise",
+                categoryLabel: "Enterprise & BMT",
+                desc: "Sistem pelacakan kinerja personel lembaga. Mendukung penginputan metrik OKR (Objectives and Key Results) secara real-time.",
+                tags: ["OKR Tracking", "Analytics", "Reporting"]
+            },
+            {
+                id: "04",
+                title: "Affiliate Database",
+                domain: "sahabat.pinbuk.id",
+                url: null,
+                category: "enterprise",
+                categoryLabel: "Enterprise & BMT",
+                desc: "Sistem basis data terpusat untuk mendata, memetakan, dan mengelola informasi kader serta entitas afiliasi lembaga.",
+                tags: ["Centralized DB", "Data Mapping", "CRM"]
+            },
+            {
+                id: "05",
+                title: "Evaluation Portal",
+                domain: "feedback.pinbuk.id",
+                url: null,
+                category: "edtech",
+                categoryLabel: "EdTech & AI",
+                desc: "Sistem penilaian digital khusus untuk mengumpulkan feedback, evaluasi program pelatihan, dan analisis kepuasan peserta otomatis.",
+                tags: ["Survey Engine", "Auto Analysis", "Training QA"]
+            },
+            {
+                id: "06",
+                title: "Finance Uploader",
+                domain: "finance.pinbuk.id",
+                url: null,
+                category: "enterprise",
+                categoryLabel: "Enterprise & BMT",
+                desc: "Platform operasional keuangan yang memudahkan alur kerja sistematis untuk unggah, catat, dan verifikasi bukti pembayaran.",
+                tags: ["Finance Ops", "Verification Flow", "Audit Trail"]
+            },
+            {
+                id: "07",
+                title: "Muslim Daily App",
+                domain: "yaumiyah.pinbuk.id",
+                url: "https://yaumiyah.pinbuk.id",
+                category: "enterprise",
+                categoryLabel: "Productivity",
+                desc: "Aplikasi pencatatan produktivitas dan pelacakan rutinitas harian (yaumiyah) untuk monitoring aktivitas spiritual terstruktur.",
+                tags: ["Habit Tracker", "Web App", "Personal Monitoring"]
+            },
+            {
+                id: "08",
+                title: "Kids Educational AI",
+                domain: "chatbot-anak.vercel.app",
+                url: "https://chatbot-anak.vercel.app/",
+                category: "edtech",
+                categoryLabel: "EdTech & AI",
+                desc: "Asisten chatbot cerdas berbasis AI yang dirancang khusus untuk menciptakan lingkungan belajar interaktif bagi anak-anak.",
+                tags: ["Generative AI", "EdTech", "Child-Safe UX"]
+            },
+            {
+                id: "09",
+                title: "IDD Translink Portal",
+                domain: "iddtranslink.com",
+                url: "https://iddtranslink.com",
+                category: "logistics",
+                categoryLabel: "Logistik Internasional",
+                desc: "Portal Company Profile penyedia logistik internasional. Dilengkapi modul jadwal layanan Export/Import & showcase Logistik Halal.",
+                tags: ["HexaStack Client", "Export/Import", "Halal Logistics"]
+            }
+        ];
+
+        function renderProjects(filter = 'all') {
+            const grid = document.getElementById('projectGrid');
+            const filtered = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+
+            grid.innerHTML = filtered.map(p => `
+                <div onclick="openProjectModal('${p.id}')" class="card-interactive p-6 flex flex-col justify-between cursor-pointer group">
+                    <div>
+                        <div class="flex items-center justify-between font-mono text-xs text-muted mb-5">
+                            <span class="text-accent font-semibold">${p.id}</span>
+                            <span class="px-2 py-0.5 surface-alt border border-hairline text-[10px] uppercase">${p.categoryLabel}</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-1.5 group-hover:text-accent transition-colors">${p.title}</h3>
+                        <p class="font-mono text-xs text-muted mb-4">${p.domain}</p>
+                        <p class="text-sm text-muted leading-relaxed line-clamp-3">${p.desc}</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-hairline flex items-center justify-between font-mono text-xs">
+                        <span class="text-muted group-hover:text-[var(--ink)] transition-colors">Detail Sistem</span>
+                        <span class="text-accent group-hover:translate-x-1 transition-transform">${p.url ? '↗' : '→'}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterProjects(category, btn) {
+            document.querySelectorAll('#projectFilters .filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderProjects(category);
+        }
+
+        function openProjectModal(id) {
+            const p = projects.find(item => item.id === id);
+            if (!p) return;
+            document.getElementById('modalIndex').textContent = `SYSTEM_ID // ${p.id}`;
+            document.getElementById('modalTitle').textContent = p.title;
+            document.getElementById('modalCategory').textContent = p.categoryLabel;
+            document.getElementById('modalDomain').textContent = p.domain;
+            document.getElementById('modalDesc').textContent = p.desc;
+            document.getElementById('modalTags').innerHTML = p.tags.map(t => `<span class="px-2.5 py-1 surface-alt border border-hairline">${t}</span>`).join('');
+            document.getElementById('modalFooter').innerHTML = p.url
+                ? `<button onclick="closeProjectModal()" class="px-4 py-2 border border-hairline font-mono text-xs">Tutup</button>
+                   <a href="${p.url}" target="_blank" class="px-4 py-2 font-mono text-xs font-semibold" style="background-color: var(--ink); color: var(--bg);">Kunjungi Live App ↗</a>`
+                : `<span class="font-mono text-xs text-muted mr-auto self-center">Akses Internal Lembaga</span>
+                   <button onclick="closeProjectModal()" class="px-4 py-2 font-mono text-xs font-semibold" style="background-color: var(--ink); color: var(--bg);">Tutup</button>`;
+            const modal = document.getElementById('projectModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeProjectModal() {
+            const modal = document.getElementById('projectModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // 2. INTERACTIVE CONSOLE TABS & TERMINAL
+        function switchConsoleTab(tab) {
+            ['profile', 'stack', 'terminal'].forEach(t => {
+                document.getElementById(`panel-${t}`).classList.toggle('hidden', t !== tab);
+                document.getElementById(`tab-${t}`).classList.toggle('active', t === tab);
+            });
+        }
+
+        const terminalCommands = {
+            help: "Perintah tersedia: whoami, stack, projects, contact, manual, clear",
+            whoami: "Ilham Januar A. (Jnxr) — Fullstack Developer, Database Analyst, Founder HexaStack Studio, dan Trainer Koding & AI.",
+            stack: "Laravel, Filament, Python, Database System, Generative AI, Tailwind CSS, REST API, React, Vue.js, Node.js, Mobile Dev.",
+            projects: "9 sistem produksi aktif (PINBUK Ecosystem, Teman Pintar AI, IDD Translink). Scroll ke section 01 untuk detail.",
+            contact: "WhatsApp: +62 851-7208-0198 | Email: ilhamjanuaraminudin@gmail.com",
+            manual: "Membuka User Manual..."
+        };
+
+        function runCommand(cmd) {
+            const out = document.getElementById('termOutput');
+            const clean = cmd.trim().toLowerCase();
+            if (!clean) return;
+            if (clean === 'clear') {
+                out.innerHTML = '<p class="text-muted">Terminal dibersihkan. Ketik <span class="text-accent font-semibold">help</span> untuk daftar perintah.</p>';
+                return;
+            }
+            const response = terminalCommands[clean] || `Perintah '${clean}' tidak dikenali. Ketik 'help'.`;
+            out.innerHTML += `<div><span class="text-accent">$</span> ${clean}</div><div class="text-muted pl-3 mb-2">${response}</div>`;
+            out.scrollTop = out.scrollHeight;
+            if (clean === 'manual') setTimeout(() => window.location.href = 'manual.html', 600);
+        }
+
+        function handleTerminalSubmit(e) {
+            e.preventDefault();
+            const input = document.getElementById('termInput');
+            runCommand(input.value);
+            input.value = '';
+        }
+
+        // 3. COMMAND PALETTE (CTRL+K)
+        const commandItems = [
+            { label: "01 / Karya & Sistem", shortcut: "#proyek", action: () => location.href = "#proyek" },
+            { label: "02 / Jejak Profesional", shortcut: "#pengalaman", action: () => location.href = "#pengalaman" },
+            { label: "03 / Pendidikan & Sertifikasi", shortcut: "#sertifikasi", action: () => location.href = "#sertifikasi" },
+            { label: "04 / Baca User Manual", shortcut: "manual.html", action: () => location.href = "manual.html" },
+            { label: "05 / Halaman Refleksi", shortcut: "ar-rahman.html", action: () => location.href = "ar-rahman.html" },
+            { label: "Unduh CV (PDF)", shortcut: "cv.pdf", action: () => window.open("cv.pdf", "_blank") },
+            { label: "Salin Alamat Email", shortcut: "COPY", action: () => copyEmail() },
+            { label: "Ganti Tema Siang / Malam", shortcut: "THEME", action: () => toggleTheme() }
+        ];
+
+        function renderCommandItems(query = '') {
+            const list = document.getElementById('cmdList');
+            const q = query.toLowerCase();
+            const items = commandItems.filter(i => i.label.toLowerCase().includes(q));
+            list.innerHTML = items.length ? items.map((item, idx) => `
+                <button onclick="executeCommand(${commandItems.indexOf(item)})" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-[var(--surface-alt)] transition-colors">
+                    <span>${item.label}</span>
+                    <span class="text-[10px] text-muted">${item.shortcut}</span>
+                </button>
+            `).join('') : '<p class="px-4 py-4 text-muted">Tidak ditemukan.</p>';
+        }
+
+        function executeCommand(index) {
+            closeCommandPalette();
+            commandItems[index].action();
+        }
+
+        function openCommandPalette() {
+            const el = document.getElementById('cmdPalette');
+            el.classList.remove('hidden');
+            el.classList.add('flex');
+            renderCommandItems();
+            const input = document.getElementById('cmdSearch');
+            input.value = '';
+            setTimeout(() => input.focus(), 30);
+        }
+
+        function closeCommandPalette() {
+            const el = document.getElementById('cmdPalette');
+            el.classList.add('hidden');
+            el.classList.remove('flex');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+                e.preventDefault();
+                openCommandPalette();
+            } else if (e.key === 'Escape') {
+                closeCommandPalette();
+                closeProjectModal();
+            }
+        });
+
+        // 4. THEME (AUTO BY TIME + MANUAL OVERRIDE)
+        function applyTheme(isDark) {
+            document.documentElement.classList.toggle('dark', isDark);
+            document.getElementById('iconSun').classList.toggle('hidden', !isDark);
+            document.getElementById('iconMoon').classList.toggle('hidden', isDark);
+        }
+
+        function initTheme() {
+            const saved = localStorage.getItem('ilhvn-theme');
+            if (saved) {
+                applyTheme(saved === 'dark');
             } else {
-                document.body.classList.remove('mode-kalem');
+                const hour = new Date().getHours();
+                applyTheme(hour >= 18 || hour < 6);
             }
         }
-        
-        // Eksekusi saat website pertama kali dibuka
-        setVibeByTime();
-        
-        // Cek secara berkala setiap 1 menit (jika tab dibiarkan terbuka lama)
-        setInterval(setVibeByTime, 60000);
+
+        function toggleTheme() {
+            const nextDark = !document.documentElement.classList.contains('dark');
+            localStorage.setItem('ilhvn-theme', nextDark ? 'dark' : 'light');
+            applyTheme(nextDark);
+        }
+
+        // 5. UTILITIES (CLOCK, MOBILE MENU, COPY TOAST)
+        function updateClock() {
+            const now = new Date();
+            const timeStr = now.toLocaleTimeString('id-ID', {
+                timeZone: 'Asia/Jakarta',
+                hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+            }).replace(/\./g, ':');
+            document.getElementById('liveClock').textContent = `${timeStr} WIB`;
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 2400);
+        }
+
+        function copyEmail() {
+            navigator.clipboard.writeText('ilhamjanuaraminudin@gmail.com');
+            showToast('Email disalin: ilhamjanuaraminudin@gmail.com');
+        }
+
+        // INIT
+        initTheme();
+        renderProjects('all');
+        updateClock();
+        setInterval(updateClock, 1000);
+
+        // Developer Console Note
+        console.log("%c ILHVN.JNRD // SYSTEM INSPECTOR ", "background: #141413; color: #F6F5F0; font-size: 13px; font-weight: bold; padding: 4px 8px; font-family: monospace;");
+        console.log("%cTerima kasih sudah mengintip ke balik layar. Jika Anda mencari engineer yang peduli pada struktur, data, dan detail — mari berkolaborasi.\nEmail: ilhamjanuaraminudin@gmail.com", "color: #1644D1; font-size: 12px; font-family: monospace; line-height: 1.6;");
     </script>
-    
-    <script>
-        console.log("%c [ SYSTEM BREACHED ] ", "background: #ff0000; color: #fff; font-size: 20px; font-weight: bold; font-family: monospace; border: 2px solid black;");
-        console.log("%c...Just kidding! Welcome to My Portofolio.", "color: #00e5ff; font-size: 16px; font-weight: bold; font-family: monospace;");
-        console.log("%cSebagai seseorang yang suka merancang arsitektur dari balik layar, saya meninggalkan detail terbaik di sini.\nJika Anda membaca pesan ini, berarti Anda sama telitinya dengan saya, dan kita harus berkolaborasi!\n\nEmail: ilhamjanuaraminudin@gmail.com", "color: #b8e829; font-size: 14px; font-family: monospace; line-height: 1.5;");
-    </script>
-    
 </body>
 </html>
