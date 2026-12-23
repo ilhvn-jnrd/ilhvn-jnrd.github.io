@@ -160,6 +160,7 @@
         <div id="mobileMenu" class="hidden lg:hidden border-t border-hairline surface px-5 py-4">
             <div class="flex flex-col gap-3 font-mono text-xs">
                 <a href="#proyek" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>01 / KARYA</span><span>→</span></a>
+                <a href="#arsitektur" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>01B / BEDAH ARSITEKTUR</span><span>→</span></a>
                 <a href="#pengalaman" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>02 / PENGALAMAN</span><span>→</span></a>
                 <a href="#sertifikasi" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>03 / SERTIFIKASI</span><span>→</span></a>
                 <a href="manual.html" class="py-1.5 flex justify-between border-b border-hairline"><span>04 / MANUAL BOOK</span><span>→</span></a>
@@ -168,7 +169,7 @@
         </div>
     </header>
 
-        <!-- ================= HERO SECTION ================= -->
+    <!-- ================= HERO SECTION ================= -->
     <section class="relative border-b border-hairline overflow-hidden">
         <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-12 pb-16 lg:pt-16 lg:pb-24">
             <!-- Clean Editorial Masthead -->
@@ -361,6 +362,54 @@
         </div>
     </section>
 
+    <!-- ================= BEDAH ARSITEKTUR ================= -->
+    <section id="arsitektur" class="py-20 lg:py-24 border-b border-hairline surface-alt">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <p class="font-mono text-xs text-accent font-semibold tracking-wider uppercase mb-2">01B / Catatan Teknis</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Bedah Arsitektur</h2>
+                </div>
+
+                <!-- Switcher Studi Kasus -->
+                <div class="flex flex-wrap gap-2 font-mono text-xs" id="archTabs">
+                    <button onclick="selectArchCase(0, this)" class="filter-btn active px-3.5 py-2">01 · Ticketing WA</button>
+                    <button onclick="selectArchCase(1, this)" class="filter-btn px-3.5 py-2">02 · LMS &amp; Payment</button>
+                    <button onclick="selectArchCase(2, this)" class="filter-btn px-3.5 py-2">03 · 72 DB LKMS/BMT</button>
+                </div>
+            </div>
+
+            <div class="border border-hairline surface">
+                <!-- Header Metadata Studi Kasus -->
+                <div class="px-6 py-4 border-b border-hairline surface-alt flex flex-wrap items-center justify-between gap-3 font-mono text-xs">
+                    <span id="archTitle" class="font-semibold text-[var(--ink)]"></span>
+                    <span id="archMeta" class="text-muted"></span>
+                </div>
+
+                <!-- Schematic Blueprint SVG -->
+                <div class="p-6 sm:p-8 border-b border-hairline overflow-x-auto">
+                    <div id="archDiagram" class="min-w-[600px]"></div>
+                </div>
+
+                <!-- 3-Column Engineering Breakdown -->
+                <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[var(--border)]">
+                    <div class="p-6 sm:p-7">
+                        <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted mb-3">01 / Tantangan</p>
+                        <p id="archChallenge" class="text-sm text-muted leading-relaxed"></p>
+                    </div>
+                    <div class="p-6 sm:p-7">
+                        <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-accent mb-3">02 / Keputusan Teknis</p>
+                        <p id="archDecision" class="text-sm text-muted leading-relaxed"></p>
+                    </div>
+                    <div class="p-6 sm:p-7">
+                        <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted mb-3">03 / Dampak Sistem</p>
+                        <p id="archImpact" class="text-sm text-muted leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- ================= PENGALAMAN ================= -->
     <section id="pengalaman" class="py-20 lg:py-24 border-b border-hairline surface">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
@@ -495,7 +544,7 @@
     <!-- ================= KONTAK ================= -->
     <section id="kontak" class="py-20 lg:py-24 surface">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="border border-hairline p-8 sm:p-12 lg:p-16 bg-grid-paper flex flex-col lg:flex-row lg:items-center justify-between gap-10" style="background-color: var(--bg);">
+            <div class="border border-hairline p-8 sm:p-12 lg:p-16 flex flex-col lg:flex-row lg:items-center justify-between gap-10" style="background-color: var(--bg);">
                 <div class="max-w-xl">
                     <p class="font-mono text-xs text-accent font-semibold tracking-wider uppercase mb-3">04 / Inisiasi Kolaborasi</p>
                     <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">Mari Berkolaborasi.</h2>
@@ -764,6 +813,7 @@
         // 3. COMMAND PALETTE (CTRL+K)
         const commandItems = [
             { label: "01 / Karya & Sistem", shortcut: "#proyek", action: () => location.href = "#proyek" },
+            { label: "01B / Bedah Arsitektur", shortcut: "#arsitektur", action: () => location.href = "#arsitektur" },
             { label: "02 / Jejak Profesional", shortcut: "#pengalaman", action: () => location.href = "#pengalaman" },
             { label: "03 / Pendidikan & Sertifikasi", shortcut: "#sertifikasi", action: () => location.href = "#sertifikasi" },
             { label: "04 / Baca User Manual", shortcut: "manual.html", action: () => location.href = "manual.html" },
@@ -777,7 +827,7 @@
             const list = document.getElementById('cmdList');
             const q = query.toLowerCase();
             const items = commandItems.filter(i => i.label.toLowerCase().includes(q));
-            list.innerHTML = items.length ? items.map((item, idx) => `
+            list.innerHTML = items.length ? items.map((item) => `
                 <button onclick="executeCommand(${commandItems.indexOf(item)})" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-[var(--surface-alt)] transition-colors">
                     <span>${item.label}</span>
                     <span class="text-[10px] text-muted">${item.shortcut}</span>
@@ -865,9 +915,102 @@
             showToast('Email disalin: ilhamjanuaraminudin@gmail.com');
         }
 
+        // 6. ARCHITECTURE CASE STUDIES (SCHEMATIC BLUEPRINT)
+        const archCases = [
+            {
+                title: "TICKETING SYSTEM — tickets.pinbuk.id",
+                meta: "LARAVEL · WHATSAPP GATEWAY · STATE MACHINE",
+                nodes: [
+                    { label: "PELAPOR", sub: "Form / WA Masuk" },
+                    { label: "API GATEWAY", sub: "Validasi & Routing" },
+                    { label: "TICKET ENGINE", sub: "Queue & SLA State" },
+                    { label: "ADMIN PANEL", sub: "Resolusi & Log" },
+                    { label: "WA NOTIFIER", sub: "Update Real-time" }
+                ],
+                challenge: "Laporan kendala sebelumnya tersebar di chat personal sehingga sulit dilacak, rawan terlewat, dan tidak memiliki riwayat penyelesaian yang terukur.",
+                decision: "Membangun alur tiket terpusat berbasis status (Open → In Progress → Resolved) yang langsung terhubung ke API WhatsApp untuk notifikasi otomatis dua arah.",
+                impact: "Seluruh komplain tercatat rapi dalam satu panel kendali, waktu respons tim lebih terukur, dan pelapor mendapat pembaruan status tanpa perlu menanyakan ulang."
+            },
+            {
+                title: "LEARNING MANAGEMENT — institute.pinbuk.id",
+                meta: "LMS · PAYMENT GATEWAY · BLENDED LEARNING",
+                nodes: [
+                    { label: "PESERTA", sub: "Katalog Pelatihan" },
+                    { label: "CHECKOUT", sub: "Invoice Generator" },
+                    { label: "PAYMENT API", sub: "Webhook Callback" },
+                    { label: "ENROLLMENT", sub: "Auto-Activate" },
+                    { label: "MODUL LMS", sub: "Online & Offline" }
+                ],
+                challenge: "Pendaftaran kursus dan verifikasi bukti transfer secara manual menghambat aktivasi peserta saat volume pendaftar meningkat menjelang jadwal pelatihan.",
+                decision: "Mengintegrasikan payment gateway dengan webhook otomatis untuk memvalidasi pembayaran dan membuka akses kelas secara instan tanpa intervensi admin.",
+                impact: "Proses pendaftaran hingga akses materi berjalan otomatis 24/7 serta mendukung pengelolaan kelas hybrid (online dan tatap muka) dalam satu ekosistem."
+            },
+            {
+                title: "MULTI-INSTITUTION DATA — 72 LKMS / BMT",
+                meta: "SQL ANALYTICS · DATA INTEGRITY · AUDIT LAYER",
+                nodes: [
+                    { label: "72 NODE BMT", sub: "Transaksi Harian" },
+                    { label: "SQL AUDIT", sub: "Deteksi Anomali" },
+                    { label: "NORMALISASI", sub: "Migrasi & Patch" },
+                    { label: "VERIFIKASI", sub: "Rekonsiliasi Saldo" },
+                    { label: "LAPORAN", sub: "Data Siap Pakai" }
+                ],
+                challenge: "Mengelola puluhan basis data lembaga keuangan syariah yang tersebar menuntut ketelitian tinggi karena satu kesalahan relasi dapat memengaruhi akurasi pencatatan keuangan.",
+                decision: "Menerapkan skrip kueri SQL terstandar untuk pemeliharaan, audit anomali data berkala, serta prosedur verifikasi sebelum eksekusi perubahan di level produksi.",
+                impact: "Konsistensi dan integritas 72 basis data lembaga tetap terjaga dengan minim gangguan operasional serta mempercepat proses asistensi teknis bagi mitra."
+            }
+        ];
+
+        function buildSchematicSVG(nodes) {
+            const boxW = 128, boxH = 62, gap = 28, startX = 10, startY = 24;
+            const totalW = startX * 2 + nodes.length * boxW + (nodes.length - 1) * gap;
+
+            const parts = nodes.map((n, i) => {
+                const x = startX + i * (boxW + gap);
+                const isCenter = i === 2;
+                const arrow = i < nodes.length - 1
+                    ? `<line x1="${x + boxW}" y1="${startY + boxH / 2}" x2="${x + boxW + gap - 5}" y2="${startY + boxH / 2}" stroke="var(--muted)" stroke-width="1.2"/>
+                       <polygon points="${x + boxW + gap - 6},${startY + boxH / 2 - 3.5} ${x + boxW + gap},${startY + boxH / 2} ${x + boxW + gap - 6},${startY + boxH / 2 + 3.5}" fill="var(--muted)"/>`
+                    : '';
+
+                return `
+                    <g>
+                        <rect x="${x}" y="${startY}" width="${boxW}" height="${boxH}"
+                              fill="${isCenter ? 'var(--accent-soft)' : 'var(--bg)'}"
+                              stroke="${isCenter ? 'var(--accent)' : 'var(--border-strong)'}"
+                              stroke-width="${isCenter ? '1.5' : '1'}"/>
+                        <text x="${x + boxW / 2}" y="${startY + 27}" text-anchor="middle"
+                              font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600"
+                              fill="${isCenter ? 'var(--accent)' : 'var(--ink)'}">${n.label}</text>
+                        <text x="${x + boxW / 2}" y="${startY + 45}" text-anchor="middle"
+                              font-family="Plus Jakarta Sans, sans-serif" font-size="10"
+                              fill="var(--muted)">${n.sub}</text>
+                    </g>
+                    ${arrow}
+                `;
+            }).join('');
+
+            return `<svg viewBox="0 0 ${totalW} 110" class="w-full h-auto" role="img" aria-label="Diagram Arsitektur Sistem">${parts}</svg>`;
+        }
+
+        function selectArchCase(index, btn) {
+            if (btn) {
+                document.querySelectorAll('#archTabs .filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            }
+            const c = archCases[index];
+            document.getElementById('archTitle').textContent = c.title;
+            document.getElementById('archMeta').textContent = c.meta;
+            document.getElementById('archDiagram').innerHTML = buildSchematicSVG(c.nodes);
+            document.getElementById('archChallenge').textContent = c.challenge;
+            document.getElementById('archDecision').textContent = c.decision;
+            document.getElementById('archImpact').textContent = c.impact;
+        }
+
         // INIT
         initTheme();
         renderProjects('all');
+        selectArchCase(0);
         updateClock();
         setInterval(updateClock, 1000);
 
