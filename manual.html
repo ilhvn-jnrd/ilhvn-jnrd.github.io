@@ -4,163 +4,245 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Manual Book Ilham Januar A. - Panduan cara kerja dan kolaborasi.">
-    <title>Ilham Januar A | User Manual</title>
+    <title>Ilham Januar A. — User Manual (DOC-01)</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23141413'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F6F5F0' font-family='monospace' font-weight='bold' font-size='14'>IJ</text></svg>">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
-        
-        body { 
-            font-family: 'Space Grotesk', sans-serif; 
-            scroll-behavior: smooth; 
-            background-color: #f4f0ea; 
-            color: #111;
+        :root {
+            --bg: #F6F5F0;
+            --surface: #FFFFFF;
+            --surface-alt: #EDEAE2;
+            --ink: #141413;
+            --muted: #5C5B54;
+            --border: #D9D6CE;
+            --border-strong: #141413;
+            --accent: #1644D1;
+            --accent-soft: #E8EEFC;
+            --grid-line: rgba(20, 20, 19, 0.045);
         }
-        .font-mono { font-family: 'Space Mono', monospace; }
-        
-        .brutal-shadow { box-shadow: 6px 6px 0px 0px rgba(17,17,17,1); }
-        .brutal-shadow-hover:hover {
-            transform: translate(4px, 4px);
-            box-shadow: 2px 2px 0px 0px rgba(17,17,17,1);
+        html.dark {
+            --bg: #111110;
+            --surface: #181816;
+            --surface-alt: #21211E;
+            --ink: #F2F1EC;
+            --muted: #9C9A90;
+            --border: #2C2C28;
+            --border-strong: #F2F1EC;
+            --accent: #668EFF;
+            --accent-soft: #1B2748;
+            --grid-line: rgba(242, 241, 236, 0.04);
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg);
+            color: var(--ink);
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .font-mono { font-family: 'IBM Plex Mono', monospace; }
+        .surface { background-color: var(--surface); border-color: var(--border); }
+        .surface-alt { background-color: var(--surface-alt); border-color: var(--border); }
+        .border-hairline { border-color: var(--border); }
+        .text-muted { color: var(--muted); }
+        .text-accent { color: var(--accent); }
+        .bg-accent-soft { background-color: var(--accent-soft); }
+        .bg-grid-paper {
+            background-image:
+                linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+            background-size: 40px 40px;
         }
     </style>
-    <style>
-        body.mode-kalem {
-            background-color: #0f172a !important; color: #cbd5e1 !important; transition: all 0.8s ease-in-out;
-        }
-        body.mode-kalem .bg-white, body.mode-kalem .bg-\[\#f4f0ea\] { background-color: #1e293b !important; border-color: #334155 !important; }
-        body.mode-kalem .border-black, body.mode-kalem .border-4, body.mode-kalem .border-2 { border-color: #334155 !important; }
-        body.mode-kalem .bg-\[\#ffc900\], body.mode-kalem .bg-\[\#00e5ff\], body.mode-kalem .bg-\[\#ff90e8\], body.mode-kalem .bg-\[\#b8e829\] {
-            background-color: #334155 !important; color: #94a3b8 !important; border-color: #475569 !important;
-        }
-        body.mode-kalem .brutal-shadow { box-shadow: 0px 10px 25px rgba(0,0,0,0.5) !important; transform: none !important; }
-        body.mode-kalem .text-black, body.mode-kalem p, body.mode-kalem h1, body.mode-kalem h2, body.mode-kalem h3 { color: #e2e8f0 !important; }
-    </style>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📖</text></svg>">
 </head>
-<body class="selection:bg-[#00e5ff] selection:text-black">
+<body class="antialiased selection:bg-[#1644D1] selection:text-white">
 
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#f4f0ea] border-b-4 border-black">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="index.html" class="text-2xl font-black tracking-tighter uppercase">
-                ILHVN<span class="bg-[#00e5ff] px-1 border-2 border-black ml-1 brutal-shadow">JNRD</span>
+    <!-- ================= NAVBAR ================= -->
+    <header class="sticky top-0 z-40 border-b border-hairline backdrop-blur-md" style="background-color: color-mix(in srgb, var(--bg) 88%, transparent);">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-2.5">
+                <span class="w-7 h-7 flex items-center justify-center font-mono text-xs font-semibold tracking-tighter" style="background-color: var(--ink); color: var(--bg);">IJ</span>
+                <span class="font-bold tracking-tight text-sm sm:text-base">ilhvn<span class="text-accent">.jnrd</span></span>
             </a>
-            
-            <div class="hidden md:flex gap-8 text-base font-bold font-mono">
-                <a href="index.html#proyek" class="hover:bg-[#ffc900] px-2 border-2 border-transparent hover:border-black transition-colors">/KARYA</a>
-                <a href="index.html#pengalaman" class="hover:bg-[#ff90e8] px-2 border-2 border-transparent hover:border-black transition-colors">/PENGALAMAN</a>
-                <a href="index.html#sertifikasi" class="hover:bg-[#00e5ff] px-2 border-2 border-transparent hover:border-black transition-colors">/SERTIFIKASI</a>
-                <a href="manual.html" class="hover:bg-[#b8e829] px-2 border-2 border-transparent hover:border-black transition-colors">/MANUAL</a>
-                <a href="ar-rahman.html" class="bg-[#ff90e8] px-2 border-2 border-black brutal-shadow transition-colors">/REFLEKSI</a>
+
+            <nav class="hidden lg:flex items-center gap-7 font-mono text-xs tracking-wide text-muted">
+                <a href="index.html#proyek" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">01</span>KARYA</a>
+                <a href="index.html#pengalaman" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">02</span>PENGALAMAN</a>
+                <a href="index.html#sertifikasi" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">03</span>SERTIFIKASI</a>
+                <a href="manual.html" class="text-[var(--ink)] font-semibold border-b-2 border-[var(--accent)] pb-0.5"><span class="text-accent mr-1">04</span>MANUAL</a>
+                <a href="ar-rahman.html" class="hover:text-[var(--ink)] transition-colors"><span class="opacity-50 mr-1">05</span>REFLEKSI</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <button onclick="toggleTheme()" class="w-9 h-9 flex items-center justify-center border border-hairline surface text-muted hover:text-[var(--ink)] hover:border-[var(--border-strong)] transition-colors" aria-label="Ganti Tema">
+                    <svg id="iconSun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+                    <svg id="iconMoon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <a href="index.html" class="px-3.5 py-2 border border-hairline surface font-mono text-xs hover:border-[var(--border-strong)] transition-colors">← Beranda</a>
+                <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="lg:hidden w-9 h-9 flex items-center justify-center border border-hairline surface" aria-label="Menu">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
             </div>
         </div>
-    </nav>
 
-    <div class="pt-32 pb-16 px-6 relative overflow-hidden min-h-screen">
-        <div class="absolute inset-0 opacity-[0.10] bg-[radial-gradient(#111_2px,transparent_2px)] [background-size:16px_16px]"></div>
-        
-        <div class="max-w-4xl mx-auto relative z-10">
-            <div class="mb-12">
-                <p class="font-mono font-bold text-sm bg-black text-white px-3 py-1 inline-block border-2 border-black brutal-shadow mb-4">
-                    [ README.TXT ]
-                </p>
-                <h1 class="text-5xl md:text-6xl font-black uppercase mb-6 leading-[4rem] md:leading-[5rem]">
-                    <span class="bg-[#ff90e8] px-3 py-1 border-4 border-black box-decoration-clone inline-block mb-4">Manual Book:</span><br>
-                    Cara Bekerja Sama <br class="hidden md:block">Dengan Saya.
-                </h1>
-                <p class="text-lg font-medium bg-white p-4 border-4 border-black brutal-shadow">
-                    Setiap sistem punya cara kerja. Dokumen ini adalah panduan cepat untuk memahami algoritma kepribadian, gaya kerja, dan cara terbaik berkolaborasi dengan saya.
-                </p>
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-hairline surface px-5 py-4">
+            <div class="flex flex-col gap-3 font-mono text-xs">
+                <a href="index.html#proyek" class="py-1.5 flex justify-between border-b border-hairline"><span>01 / KARYA</span><span>→</span></a>
+                <a href="index.html#pengalaman" class="py-1.5 flex justify-between border-b border-hairline"><span>02 / PENGALAMAN</span><span>→</span></a>
+                <a href="index.html#sertifikasi" class="py-1.5 flex justify-between border-b border-hairline"><span>03 / SERTIFIKASI</span><span>→</span></a>
+                <a href="manual.html" class="py-1.5 flex justify-between border-b border-hairline text-accent font-semibold"><span>04 / MANUAL BOOK</span><span>●</span></a>
+                <a href="ar-rahman.html" class="py-1.5 flex justify-between"><span>05 / REFLEKSI</span><span>→</span></a>
             </div>
+        </div>
+    </header>
 
-            <div class="space-y-10">
-                <!-- Kategori 1: Spesifikasi Inti -->
-                <div class="bg-[#f4f0ea] p-8 border-4 border-black brutal-shadow flex flex-col md:flex-row gap-6">
-                    <div class="w-16 h-16 bg-[#ffc900] border-4 border-black text-3xl flex items-center justify-center shrink-0">⚙️</div>
-                    <div>
-                        <h2 class="text-3xl font-black uppercase mb-6 border-b-4 border-black pb-2">Spesifikasi Inti</h2>
-                        
-                        <div class="space-y-6">
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#00e5ff] inline-block px-2 border-2 border-black mb-2">Tipe ISFJ (The Defender)</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Sistem dasar saya berjalan pada logika ISFJ. Saya sangat observan, berempati tinggi, dan selalu memastikan harmoni. Saya pendengar yang baik yang lebih suka bekerja di balik layar memastikan semuanya berjalan sempurna tanpa cacat.</p>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#ff90e8] inline-block px-2 border-2 border-black mb-2">Overthinker Module</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Saya pemikir ulung. Semua skenario, risiko, dan detail diproses berkali-kali di kepala saya. Ini membuat hasil kerja saya sangat matang, meski kadang mesin saya terlihat sibuk memikirkan banyak hal.</p>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#b8e829] inline-block px-2 border-2 border-black mb-2">Penyakit "Yes-Man"</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Saya punya bug bawaan: sangat sulit bilang "TIDAK" kepada orang lain. Saya cenderung mengiyakan permintaan karena insting alami saya adalah membantu dan menyenangkan rekan tim.</p>
-                            </div>
+    <!-- ================= HEADER SPEC ================= -->
+    <section class="border-b border-hairline bg-grid-paper py-16">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-wrap items-center gap-3 font-mono text-xs text-muted mb-5">
+                <span class="px-2.5 py-1 bg-accent-soft text-accent font-semibold">DOC-ID: ILHAM-OP-01</span>
+                <span>README.MD</span>
+                <span class="opacity-40">/</span>
+                <span>WORKING WITH ME</span>
+            </div>
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight max-w-3xl mb-5">
+                Manual Book: Cara Bekerja Sama Dengan Saya.
+            </h1>
+            <p class="text-base text-muted leading-relaxed max-w-2xl">
+                Setiap sistem punya dokumentasi agar berjalan optimal. Halaman ini merangkum cara kerja, ekspektasi kolaborasi, serta pola komunikasi yang paling efektif saat bekerja bersama saya.
+            </p>
+        </div>
+    </section>
+
+    <!-- ================= DOCUMENTATION BODY ================= -->
+    <main class="max-w-6xl mx-auto px-5 sm:px-8 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Sticky Table of Contents -->
+            <aside class="lg:col-span-3">
+                <div class="lg:sticky lg:top-24 border border-hairline surface p-5">
+                    <p class="font-mono text-[11px] uppercase tracking-wider text-muted mb-4">Daftar Isi</p>
+                    <nav class="flex flex-col gap-2.5 font-mono text-xs">
+                        <a href="#spesifikasi" class="hover:text-accent transition-colors">01. Spesifikasi Inti</a>
+                        <a href="#protokol" class="hover:text-accent transition-colors">02. Protokol Kerja</a>
+                        <a href="#komunikasi" class="hover:text-accent transition-colors">03. Antarmuka Komunikasi</a>
+                    </nav>
+                </div>
+            </aside>
+
+            <!-- Sections -->
+            <div class="lg:col-span-9 space-y-12">
+
+                <!-- 01 Spesifikasi Inti -->
+                <section id="spesifikasi" class="border border-hairline surface p-7 sm:p-9 scroll-mt-24">
+                    <div class="flex items-baseline justify-between border-b border-hairline pb-4 mb-6">
+                        <div>
+                            <span class="font-mono text-xs text-accent font-semibold">SECTION 01</span>
+                            <h2 class="text-2xl font-bold mt-1">Spesifikasi Inti</h2>
+                        </div>
+                        <span class="font-mono text-xs text-muted">CORE_SPEC</span>
+                    </div>
+
+                    <div class="divide-y divide-[var(--border)]">
+                        <div class="py-5 first:pt-0">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">1.1 Tipe ISFJ (The Defender)</h3>
+                            <p class="text-sm text-muted leading-relaxed">Sistem dasar saya berjalan pada logika ISFJ. Saya sangat observan, berempati tinggi, dan selalu memastikan harmoni. Saya pendengar yang baik yang lebih suka bekerja di balik layar memastikan semuanya berjalan sempurna tanpa cacat.</p>
+                        </div>
+                        <div class="py-5">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">1.2 Overthinker Module</h3>
+                            <p class="text-sm text-muted leading-relaxed">Saya pemikir ulung. Semua skenario, risiko, dan detail diproses berkali-kali di kepala saya. Ini membuat hasil kerja saya sangat matang, meski kadang mesin saya terlihat sibuk memikirkan banyak hal.</p>
+                        </div>
+                        <div class="pt-5">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">1.3 Kecenderungan "Yes-Man"</h3>
+                            <p class="text-sm text-muted leading-relaxed">Saya punya kecenderungan bawaan: sangat sulit bilang "TIDAK" kepada orang lain. Saya cenderung mengiyakan permintaan karena insting alami saya adalah membantu dan menjaga ritme rekan tim tetap lancar.</p>
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <!-- Kategori 2: Protokol Eksekusi Kerja -->
-                <div class="bg-white p-8 border-4 border-black brutal-shadow flex flex-col md:flex-row gap-6">
-                    <div class="w-16 h-16 bg-[#00e5ff] border-4 border-black text-3xl flex items-center justify-center shrink-0">🚀</div>
-                    <div>
-                        <h2 class="text-3xl font-black uppercase mb-6 border-b-4 border-black pb-2">Protokol Kerja</h2>
-                        
-                        <div class="space-y-6">
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#ffc900] inline-block px-2 border-2 border-black mb-2">Strictly Structured</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Saya membenci pekerjaan yang acak-acakan. Memberi saya tugas berarti harus ada timeline yang jelas, manajemen waktu, dan instruksi detail. Keteraturan adalah bahan bakar utama saya.</p>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#ff90e8] inline-block px-2 border-2 border-black mb-2">High Adaptability & Hard Worker</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Mesin saya beradaptasi dengan sangat cepat di lingkungan baru. Sekali tujuan ditetapkan, mode "Pekerja Keras" otomatis menyala hingga proyek tersebut tuntas.</p>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#b8e829] inline-block px-2 border-2 border-black mb-2">Time Discipline (Anti-Telat)</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Waktu adalah metrik absolut. Saya sangat menghargai ketepatan waktu. Standar operasional saya: tiba 1 jam lebih awal sebelum jadwal yang disepakati.</p>
-                            </div>
+                <!-- 02 Protokol Kerja -->
+                <section id="protokol" class="border border-hairline surface p-7 sm:p-9 scroll-mt-24">
+                    <div class="flex items-baseline justify-between border-b border-hairline pb-4 mb-6">
+                        <div>
+                            <span class="font-mono text-xs text-accent font-semibold">SECTION 02</span>
+                            <h2 class="text-2xl font-bold mt-1">Protokol Kerja</h2>
+                        </div>
+                        <span class="font-mono text-xs text-muted">WORKFLOW_SOP</span>
+                    </div>
+
+                    <div class="divide-y divide-[var(--border)]">
+                        <div class="py-5 first:pt-0">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">2.1 Strictly Structured</h3>
+                            <p class="text-sm text-muted leading-relaxed">Saya tidak cocok dengan pekerjaan yang acak-acakan. Memberi saya tugas berarti harus ada timeline yang jelas, manajemen waktu, dan instruksi detail. Keteraturan adalah bahan bakar utama saya.</p>
+                        </div>
+                        <div class="py-5">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">2.2 High Adaptability &amp; Hard Worker</h3>
+                            <p class="text-sm text-muted leading-relaxed">Saya beradaptasi dengan sangat cepat di lingkungan baru. Sekali tujuan ditetapkan, mode kerja penuh otomatis berjalan konsisten hingga proyek tersebut tuntas.</p>
+                        </div>
+                        <div class="pt-5">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">2.3 Time Discipline (Anti-Telat)</h3>
+                            <p class="text-sm text-muted leading-relaxed">Waktu adalah metrik absolut. Saya sangat menghargai ketepatan waktu. Standar operasional pribadi saya: tiba hingga 1 jam lebih awal sebelum jadwal yang disepakati.</p>
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <!-- Kategori 3: Antarmuka Komunikasi -->
-                <div class="bg-[#f4f0ea] p-8 border-4 border-black brutal-shadow flex flex-col md:flex-row gap-6">
-                    <div class="w-16 h-16 bg-[#ff90e8] border-4 border-black text-3xl flex items-center justify-center shrink-0">💬</div>
-                    <div>
-                        <h2 class="text-3xl font-black uppercase mb-6 border-b-4 border-black pb-2">Antarmuka Komunikasi</h2>
-                        
-                        <div class="space-y-6">
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#00e5ff] inline-block px-2 border-2 border-black mb-2">Ping-To-Talk (Small Talk Issue)</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Saya sangat buruk memulai obrolan di luar topik pekerjaan. Saya ingin ngobrol, tapi sistem saya menunggu di-"ping" (ditanya) duluan. Tolong sapa saya duluan, dan saya akan merespon dengan hangat!</p>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#ffc900] inline-block px-2 border-2 border-black mb-2">Always-On Mode (Fast Respon)</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Saya adalah jaminan respon kilat dalam kondisi apapun. Pengecualian tunggal: saat status saya sedang "Mengajar/Presentasi", koneksi ke HP atau sosmed akan terputus total.</p>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold bg-[#b8e829] inline-block px-2 border-2 border-black mb-2">Humor Firewall</h3>
-                                <p class="font-mono text-sm font-bold leading-relaxed">Saya sering terlihat terlalu serius. Kadang saya susah diajak bercanda atau loading-nya lama. Entah karena tembok firewall saya terlalu tinggi, atau memang frekuensi jokes kita yang beda server. Jangan menyerah, coba lagi!</p>
-                            </div>
+                <!-- 03 Antarmuka Komunikasi -->
+                <section id="komunikasi" class="border border-hairline surface p-7 sm:p-9 scroll-mt-24">
+                    <div class="flex items-baseline justify-between border-b border-hairline pb-4 mb-6">
+                        <div>
+                            <span class="font-mono text-xs text-accent font-semibold">SECTION 03</span>
+                            <h2 class="text-2xl font-bold mt-1">Antarmuka Komunikasi</h2>
+                        </div>
+                        <span class="font-mono text-xs text-muted">COMM_PROTOCOL</span>
+                    </div>
+
+                    <div class="divide-y divide-[var(--border)]">
+                        <div class="py-5 first:pt-0">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">3.1 Ping-To-Talk (Small Talk Issue)</h3>
+                            <p class="text-sm text-muted leading-relaxed">Saya kurang mahir memulai obrolan di luar topik pekerjaan. Saya senang mengobrol, tetapi cenderung menunggu disapa atau ditanya duluan. Silakan mulai duluan, dan saya akan merespons dengan hangat.</p>
+                        </div>
+                        <div class="py-5">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">3.2 Always-On Mode (Fast Respon)</h3>
+                            <p class="text-sm text-muted leading-relaxed">Saya berusaha merespons secepat mungkin dalam kondisi apa pun. Pengecualian tunggal: saat sedang mengajar atau presentasi, akses ke HP dan media sosial akan berhenti sementara.</p>
+                        </div>
+                        <div class="pt-5">
+                            <h3 class="font-mono text-sm font-semibold text-accent mb-2">3.3 Humor Firewall</h3>
+                            <p class="text-sm text-muted leading-relaxed">Saya sering terlihat terlalu serius dan kadang lambat menangkap candaan. Entah karena terlalu fokus atau frekuensi humor yang berbeda—tidak masalah, tetap santai saja saat berinteraksi dengan saya.</p>
                         </div>
                     </div>
-                </div>
+                </section>
 
             </div>
         </div>
-    </div>
+    </main>
 
-    <footer class="bg-black py-6 text-center border-t-4 border-black font-mono font-bold text-sm uppercase text-white">
-        <p>© 2026 Ilham Januar A. | System Documentation.</p>
+    <footer class="border-t border-hairline py-8">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-muted">
+            <p>© 2026 Ilham Januar A. — System Documentation.</p>
+            <a href="index.html" class="text-accent hover:underline">← Kembali ke Portofolio</a>
+        </div>
     </footer>
 
     <script>
-        function setVibeByTime() {
-            const currentHour = new Date().getHours();
-            if (currentHour >= 18 || currentHour < 6) {
-                document.body.classList.add('mode-kalem');
-            } else {
-                document.body.classList.remove('mode-kalem');
+        function applyTheme(isDark) {
+            document.documentElement.classList.toggle('dark', isDark);
+            document.getElementById('iconSun').classList.toggle('hidden', !isDark);
+            document.getElementById('iconMoon').classList.toggle('hidden', isDark);
+        }
+        function initTheme() {
+            const saved = localStorage.getItem('ilhvn-theme');
+            if (saved) applyTheme(saved === 'dark');
+            else {
+                const hour = new Date().getHours();
+                applyTheme(hour >= 18 || hour < 6);
             }
         }
-        setVibeByTime();
-        setInterval(setVibeByTime, 60000);
+        function toggleTheme() {
+            const nextDark = !document.documentElement.classList.contains('dark');
+            localStorage.setItem('ilhvn-theme', nextDark ? 'dark' : 'light');
+            applyTheme(nextDark);
+        }
+        initTheme();
     </script>
 </body>
 </html>
