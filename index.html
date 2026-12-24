@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portofolio Digital Ilham. Profesional IT, Analis Data, dan Fasilitator Koding & Kecerdasan Artifisial. Membangun sistem dan berbagi ilmu.">
-    <meta name="keywords" content="Ilham Januar A, IT Professional, Trainer Koding AI, Web Developer, Database Analyst, Portofolio IT, HexaStack Studio">
-    <meta name="author" content="Ilham">
+    <meta name="description" content="Portofolio Digital Ilham Januar Aminudin. Full-Stack & Mobile Developer, Enterprise Application Support (SFA/IDS), Database Analyst, dan Trainer Koding & AI.">
+    <meta name="keywords" content="Ilham Januar Aminudin, Full-Stack Developer, Laravel, Filament, Python, Mobile Developer, Application Support, Jira, Database Analyst, Trainer Koding AI">
+    <meta name="author" content="Ilham Januar Aminudin">
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="zfgv_VRp86WMC8lG1JpF6J9lyd7KY8TFt0W3KzH_CVo" />
-    <meta property="og:title" content="Ilham | IT & Training Professional">
-    <meta property="og:description" content="Hidup Sekali, Berarti, Lalu Mati. Eksplorasi karya dan perjalanan karir saya di bidang Teknologi dan Pendidikan.">
+    <meta property="og:title" content="Ilham Januar Aminudin — Full-Stack Developer & Enterprise App Support">
+    <meta property="og:description" content="Hidup Sekali, Berarti, Lalu Mati. 6+ tahun membangun sistem web & mobile, mengelola infrastruktur data, serta melatih Koding & AI.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ilhvn-jnrd.github.io/">
-    <title>Ilham Januar A. — Systems Engineer & AI Educator</title>
+    <title>Ilham Januar Aminudin — Full-Stack Developer &amp; Enterprise App Support</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +29,6 @@
             --border-strong: #141413;
             --accent: #1644D1;
             --accent-soft: #E8EEFC;
-            --grid-line: rgba(20, 20, 19, 0.045);
         }
         html.dark {
             --bg: #111110;
@@ -41,7 +40,6 @@
             --border-strong: #F2F1EC;
             --accent: #668EFF;
             --accent-soft: #1B2748;
-            --grid-line: rgba(242, 241, 236, 0.04);
         }
 
         html { scroll-behavior: smooth; }
@@ -52,13 +50,6 @@
             transition: background-color 0.25s ease, color 0.25s ease;
         }
         .font-mono { font-family: 'IBM Plex Mono', monospace; }
-
-        .bg-grid-paper {
-            background-image:
-                linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
 
         .surface { background-color: var(--surface); border-color: var(--border); }
         .surface-alt { background-color: var(--surface-alt); border-color: var(--border); }
@@ -105,7 +96,6 @@
             border-bottom-color: var(--accent);
         }
 
-        /* Custom Scrollbar */
         ::-webkit-scrollbar { width: 8px; height: 8px; }
         ::-webkit-scrollbar-track { background: var(--bg); }
         ::-webkit-scrollbar-thumb { background: var(--border); }
@@ -159,6 +149,7 @@
         <!-- Mobile Drawer -->
         <div id="mobileMenu" class="hidden lg:hidden border-t border-hairline surface px-5 py-4">
             <div class="flex flex-col gap-3 font-mono text-xs">
+                <a href="#keahlian" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>00 / KAPABILITAS</span><span>→</span></a>
                 <a href="#proyek" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>01 / KARYA</span><span>→</span></a>
                 <a href="#arsitektur" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>01B / BEDAH ARSITEKTUR</span><span>→</span></a>
                 <a href="#pengalaman" onclick="toggleMobileMenu()" class="py-1.5 flex justify-between border-b border-hairline"><span>02 / PENGALAMAN</span><span>→</span></a>
@@ -175,10 +166,10 @@
             <!-- Clean Editorial Masthead -->
             <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-12 border-b border-hairline text-xs text-muted">
                 <p class="font-medium tracking-tight text-[var(--ink)]">
-                    Ilham Januar Aminudin <span class="text-muted font-normal">— Systems Engineer &amp; AI Educator</span>
+                    Ilham Januar Aminudin <span class="text-muted font-normal">— Full-Stack Developer, Enterprise Support &amp; AI Educator</span>
                 </p>
                 <p class="font-mono text-[11px] tracking-wide">
-                    Jakarta, ID · <span id="liveClock">--:--:-- WIB</span>
+                    East Jakarta, ID · <span id="liveClock">--:--:-- WIB</span>
                 </p>
             </div>
 
@@ -191,7 +182,7 @@
                     </h1>
 
                     <p class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl mb-8">
-                        Halo, saya Ilham. Sehari-hari aktif merancang aplikasi dan mengelola basis data, sekaligus bersemangat membantu rekan pendidik memanfaatkan <strong class="text-[var(--ink)] font-semibold">Koding &amp; Kecerdasan Artifisial</strong>.
+                        Profesional IT dengan pengalaman lebih dari 6 tahun dalam pengembangan aplikasi <strong class="text-[var(--ink)] font-semibold">web &amp; mobile</strong>, dukungan sistem produksi <strong class="text-[var(--ink)] font-semibold">enterprise (SFA/IDS)</strong>, analisis basis data, serta pelatihan <strong class="text-[var(--ink)] font-semibold">Koding &amp; Kecerdasan Artifisial</strong>.
                     </p>
 
                     <div class="flex flex-wrap items-center gap-3 mb-12">
@@ -210,16 +201,16 @@
                     <!-- Concrete Metrics Strip -->
                     <div class="grid grid-cols-3 gap-4 pt-8 border-t border-hairline">
                         <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">6+ Thn</p>
+                            <p class="font-mono text-[11px] text-muted mt-1 uppercase">Pengalaman IT &amp; Ops</p>
+                        </div>
+                        <div>
                             <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">72+</p>
                             <p class="font-mono text-[11px] text-muted mt-1 uppercase">Database LKMS/BMT</p>
                         </div>
                         <div>
-                            <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">9+</p>
-                            <p class="font-mono text-[11px] text-muted mt-1 uppercase">Sistem Produksi</p>
-                        </div>
-                        <div>
-                            <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">2018</p>
-                            <p class="font-mono text-[11px] text-muted mt-1 uppercase">Aktif di Industri IT</p>
+                            <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">12+</p>
+                            <p class="font-mono text-[11px] text-muted mt-1 uppercase">Web, Mobile &amp; Bot</p>
                         </div>
                     </div>
                 </div>
@@ -238,64 +229,70 @@
                         </div>
 
                         <!-- Tab 1: profile.json -->
-                        <div id="panel-profile" class="p-5 font-mono text-xs leading-relaxed overflow-x-auto min-h-[300px]">
+                        <div id="panel-profile" class="p-5 font-mono text-xs leading-relaxed overflow-x-auto min-h-[310px]">
 <pre class="text-[var(--ink)]"><span class="text-muted">01</span>  {
 <span class="text-muted">02</span>    <span class="text-accent">"nama"</span>: "Ilham Januar Aminudin",
-<span class="text-muted">03</span>    <span class="text-accent">"peran"</span>: [
-<span class="text-muted">04</span>      "Founder &amp; Tech Lead @ HexaStack Studio",
-<span class="text-muted">05</span>      "IT Professional &amp; Database Analyst",
-<span class="text-muted">06</span>      "Trainer Koding &amp; AI"
+<span class="text-muted">03</span>    <span class="text-accent">"peran_aktif"</span>: [
+<span class="text-muted">04</span>      "Customer Support (SFA/IDS) @ PT Eska Link",
+<span class="text-muted">05</span>      "Full-Stack &amp; Mobile Dev @ Yayasan PINBUK",
+<span class="text-muted">06</span>      "AI &amp; Coding Trainer (Kemendikdasmen)"
 <span class="text-muted">07</span>    ],
-<span class="text-muted">08</span>    <span class="text-accent">"fokus"</span>: "Arsitektur Web, Data &amp; EdTech",
-<span class="text-muted">09</span>    <span class="text-accent">"prinsip"</span>: "Terstruktur, Presisi, Tepat Waktu",
-<span class="text-muted">10</span>    <span class="text-accent">"manual"</span>: <a href="manual.html" class="underline text-accent">"/manual.html"</a>
-<span class="text-muted">11</span>  }</pre>
+<span class="text-muted">08</span>    <span class="text-accent">"fokus"</span>: "Backend, Mobile, Ops &amp; Payment API",
+<span class="text-muted">09</span>    <span class="text-accent">"github"</span>: <a href="https://github.com/ilhvn-jnrd" target="_blank" class="underline text-accent">"github.com/ilhvn-jnrd"</a>,
+<span class="text-muted">10</span>    <span class="text-accent">"linkedin"</span>: <a href="https://linkedin.com/in/ilhamaminudin" target="_blank" class="underline text-accent">"in/ilhamaminudin"</a>,
+<span class="text-muted">11</span>    <span class="text-accent">"manual"</span>: <a href="manual.html" class="underline text-accent">"/manual.html"</a>
+<span class="text-muted">12</span>  }</pre>
                         </div>
 
                         <!-- Tab 2: stack.yml -->
-                        <div id="panel-stack" class="hidden p-5 font-mono text-xs leading-relaxed min-h-[300px]">
-                            <p class="text-muted mb-3"># Kapabilitas &amp; Ekosistem Teknis</p>
+                        <div id="panel-stack" class="hidden p-5 font-mono text-xs leading-relaxed min-h-[310px]">
+                            <p class="text-muted mb-3"># Upgraded Technical Capabilities</p>
                             <div class="space-y-3">
                                 <div>
-                                    <span class="text-accent font-semibold">backend_data:</span>
+                                    <span class="text-accent font-semibold">programming_frameworks:</span>
                                     <div class="flex flex-wrap gap-1.5 mt-1.5">
                                         <span class="px-2 py-0.5 border border-hairline surface-alt">Laravel</span>
                                         <span class="px-2 py-0.5 border border-hairline surface-alt">Filament</span>
                                         <span class="px-2 py-0.5 border border-hairline surface-alt">Python</span>
-                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Node.js</span>
-                                        <span class="px-2 py-0.5 border border-hairline surface-alt">REST API</span>
-                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Database System</span>
-                                    </div>
-                                </div>
-                                <div>
-                                    <span class="text-accent font-semibold">frontend_mobile:</span>
-                                    <div class="flex flex-wrap gap-1.5 mt-1.5">
-                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Tailwind CSS</span>
-                                        <span class="px-2 py-0.5 border border-hairline surface-alt">React</span>
-                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Vue.js</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">SQL</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">JavaScript</span>
                                         <span class="px-2 py-0.5 border border-hairline surface-alt">Mobile Dev</span>
                                     </div>
                                 </div>
                                 <div>
-                                    <span class="text-accent font-semibold">intelligence_arch:</span>
+                                    <span class="text-accent font-semibold">infra_operations:</span>
                                     <div class="flex flex-wrap gap-1.5 mt-1.5">
-                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Generative AI</span>
-                                        <span class="px-2 py-0.5 border border-hairline surface-alt">System Architecture</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Server &amp; Log Monitoring</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Git (git pull)</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">GitHub Actions</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Vercel</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">AWS Cloud</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="text-accent font-semibold">support_qa_apis:</span>
+                                    <div class="flex flex-wrap gap-1.5 mt-1.5">
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Jira (CR/Bug)</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Release Form</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">SFA / IDS QA</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">DOKU · Midtrans · Jokul</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Discord Bots</span>
+                                        <span class="px-2 py-0.5 border border-hairline surface-alt">Gen AI</span>
                                     </div>
                                 </div>
                             </div>
                         </div>
 
                         <!-- Tab 3: Interactive CLI Terminal -->
-                        <div id="panel-terminal" class="hidden p-5 font-mono text-xs min-h-[300px] flex flex-col justify-between">
-                            <div id="termOutput" class="space-y-2 mb-4 max-h-[210px] overflow-y-auto pr-1">
-                                <p class="text-muted">IlhamOS v2.6 — Ketik <span class="text-accent font-semibold">help</span> atau klik perintah cepat di bawah.</p>
+                        <div id="panel-terminal" class="hidden p-5 font-mono text-xs min-h-[310px] flex flex-col justify-between">
+                            <div id="termOutput" class="space-y-2 mb-4 max-h-[215px] overflow-y-auto pr-1">
+                                <p class="text-muted">IlhamOS v3.0 — Ketik <span class="text-accent font-semibold">help</span> atau klik perintah cepat di bawah.</p>
                             </div>
                             <div>
                                 <div class="flex flex-wrap gap-1.5 mb-3">
                                     <button onclick="runCommand('whoami')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">whoami</button>
                                     <button onclick="runCommand('stack')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">stack</button>
-                                    <button onclick="runCommand('projects')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">projects</button>
+                                    <button onclick="runCommand('ops')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">ops</button>
                                     <button onclick="runCommand('contact')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">contact</button>
                                     <button onclick="runCommand('clear')" class="px-2 py-0.5 border border-hairline surface-alt hover:border-[var(--border-strong)]">clear</button>
                                 </div>
@@ -308,7 +305,7 @@
 
                         <!-- Console Footer -->
                         <div class="px-4 py-2 border-t border-hairline surface-alt flex items-center justify-between font-mono text-[11px] text-muted">
-                            <span>HexaStack Studio</span>
+                            <span>CV Synced · 2026</span>
                             <button onclick="switchConsoleTab('terminal'); setTimeout(() => document.getElementById('termInput').focus(), 50)" class="text-accent hover:underline">Coba Terminal →</button>
                         </div>
                     </div>
@@ -317,23 +314,53 @@
         </div>
     </section>
 
-    <!-- ================= TECH CAPABILITIES STRIP ================= -->
-    <section class="border-b border-hairline surface">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-6 flex flex-col md:flex-row md:items-center gap-4">
-            <span class="font-mono text-xs font-semibold uppercase tracking-wider text-muted shrink-0">Core Stack</span>
-            <div class="flex flex-wrap gap-2 font-mono text-xs">
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Laravel</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Filament</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Python</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Database System</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Generative AI</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Tailwind CSS</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">REST API</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">React</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Vue.js</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Node.js</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">Mobile Dev</span>
-                <span class="px-2.5 py-1 border border-hairline surface-alt">System Architecture</span>
+    <!-- ================= KAPABILITAS TEKNIS (3-PILLAR MATRIX) ================= -->
+    <section id="keahlian" class="border-b border-hairline surface">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 divide-y lg:divide-y-0 lg:divide-x divide-[var(--border)]">
+                <!-- Pillar 1 -->
+                <div class="py-8 lg:pr-8">
+                    <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-accent mb-3">01 · Programming &amp; Frameworks</p>
+                    <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Laravel</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Filament</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Python</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">SQL</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">JavaScript</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Mobile App Dev</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Tailwind CSS</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">REST API</span>
+                    </div>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="py-8 lg:px-8">
+                    <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-accent mb-3">02 · Infrastructure &amp; Operations</p>
+                    <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Server &amp; Storage Monitoring</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Background Jobs &amp; Logs</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Git (git pull)</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">GitHub Actions</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Vercel</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">AWS Cloud</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Database Management</span>
+                    </div>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="py-8 lg:pl-8">
+                    <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-accent mb-3">03 · Tools, Support &amp; APIs</p>
+                    <div class="flex flex-wrap gap-1.5 font-mono text-xs">
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Jira (CR &amp; Bug Specs)</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Release Form Docs</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">QA &amp; Testing (SFA/IDS/Mobile)</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">DOKU</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Midtrans</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Jokul Checkout</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Discord Bots</span>
+                        <span class="px-2.5 py-1 border border-hairline surface-alt">Generative AI</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -349,15 +376,16 @@
 
                 <!-- Interactive Category Filter -->
                 <div class="flex flex-wrap gap-2 font-mono text-xs" id="projectFilters">
-                    <button onclick="filterProjects('all', this)" class="filter-btn active px-3.5 py-2">Semua (9)</button>
-                    <button onclick="filterProjects('enterprise', this)" class="filter-btn px-3.5 py-2">Enterprise &amp; BMT (5)</button>
+                    <button onclick="filterProjects('all', this)" class="filter-btn active px-3.5 py-2">Semua (12)</button>
+                    <button onclick="filterProjects('enterprise', this)" class="filter-btn px-3.5 py-2">Enterprise &amp; BMT (6)</button>
                     <button onclick="filterProjects('edtech', this)" class="filter-btn px-3.5 py-2">EdTech &amp; AI (3)</button>
+                    <button onclick="filterProjects('mobile', this)" class="filter-btn px-3.5 py-2">Mobile &amp; Bot (2)</button>
                     <button onclick="filterProjects('logistics', this)" class="filter-btn px-3.5 py-2">Logistik (1)</button>
                 </div>
             </div>
 
             <div id="projectGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-                <!-- Rendered cleanly via JS for filter & modal inspection -->
+                <!-- Rendered via JS for filter & modal inspection -->
             </div>
         </div>
     </section>
@@ -373,9 +401,10 @@
 
                 <!-- Switcher Studi Kasus -->
                 <div class="flex flex-wrap gap-2 font-mono text-xs" id="archTabs">
-                    <button onclick="selectArchCase(0, this)" class="filter-btn active px-3.5 py-2">01 · Ticketing WA</button>
-                    <button onclick="selectArchCase(1, this)" class="filter-btn px-3.5 py-2">02 · LMS &amp; Payment</button>
-                    <button onclick="selectArchCase(2, this)" class="filter-btn px-3.5 py-2">03 · 72 DB LKMS/BMT</button>
+                    <button onclick="selectArchCase(0, this)" class="filter-btn active px-3.5 py-2">01 · Enterprise Support &amp; Ops</button>
+                    <button onclick="selectArchCase(1, this)" class="filter-btn px-3.5 py-2">02 · Payment &amp; LMS</button>
+                    <button onclick="selectArchCase(2, this)" class="filter-btn px-3.5 py-2">03 · Workflow &amp; Bot</button>
+                    <button onclick="selectArchCase(3, this)" class="filter-btn px-3.5 py-2">04 · 72 DB LKMS/BMT</button>
                 </div>
             </div>
 
@@ -419,7 +448,7 @@
                         <p class="font-mono text-xs text-accent font-semibold tracking-wider uppercase mb-2">02 / Rekam Jejak</p>
                         <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">Jejak Profesional</h2>
                         <p class="text-sm text-muted leading-relaxed mb-6">
-                            Perjalanan membangun infrastruktur data keuangan syariah, memimpin pengembangan perangkat lunak B2B, hingga membina kompetensi Koding &amp; AI bagi pendidik.
+                            Lebih dari 6 tahun berkarya dari analisis database institusi keuangan, arsitektur aplikasi full-stack &amp; mobile, operasional produksi enterprise (SFA/IDS), hingga pelatihan Koding &amp; AI.
                         </p>
                         <a href="cv.pdf" target="_blank" class="inline-flex items-center gap-2 font-mono text-xs font-semibold text-accent hover:underline">
                             <span>Unduh Resume Lengkap (PDF)</span>
@@ -429,51 +458,63 @@
                 </div>
 
                 <div class="lg:col-span-8 divide-y divide-[var(--border)] border-t border-b border-hairline">
-                    <!-- Item 1 -->
+                    <!-- Item 1: PT Eska Link -->
                     <article class="py-8 group">
                         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
-                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Founder &amp; Tech Lead</h3>
-                            <span class="font-mono text-xs text-muted">2024 — Saat Ini</span>
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Customer Support (Enterprise App &amp; Ops)</h3>
+                            <span class="font-mono text-xs text-muted">Agu 2026 — Saat Ini</span>
                         </div>
-                        <p class="font-mono text-xs font-medium text-accent mb-3">HexaStack Studio</p>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">PT Eska Link (eskalink.com) · Jakarta</p>
                         <p class="text-sm text-muted leading-relaxed">
-                            Mendirikan dan mengelola studio pengembangan perangkat lunak independen. Merancang arsitektur sistem, mengelola basis data, dan mengeksekusi berbagai solusi IT terintegrasi untuk klien B2B.
+                            Menginvestigasi dan memverifikasi bug pada sistem Sales Force Automation (SFA), Integrated Distribution Systems (IDS), dan aplikasi Mobile. Menyusun dokumentasi Release Form, spesifikasi Change Request (CR) &amp; bug di Jira, sinkronisasi repositori via <code class="font-mono text-xs">git pull</code>, serta pemantauan proaktif kesehatan server, storage, background jobs, dan log aplikasi.
                         </p>
                     </article>
 
-                    <!-- Item 2 -->
+                    <!-- Item 2: Yayasan PINBUK Freelance -->
                     <article class="py-8 group">
                         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
-                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Trainer Koding &amp; AI</h3>
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Freelance Full-Stack &amp; Mobile Developer</h3>
+                            <span class="font-mono text-xs text-muted">Agu 2026 — Saat Ini</span>
+                        </div>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">Yayasan PINBUK Indonesia · Jakarta</p>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Merancang dan membangun platform manajemen Koperasi Syariah (<code class="font-mono text-xs">siskop.pinbuk.id</code>) untuk digitalisasi akuntansi, simpanan, dan keanggotaan. Mengembangkan aplikasi mobile keanggotaan all-in-one dengan fitur jadwal sholat, Al-Qur'an, habit tracker, keuangan pribadi, dan modul komunitas.
+                        </p>
+                    </article>
+
+                    <!-- Item 3: LPD Yayasan Pinbuk Trainer -->
+                    <article class="py-8 group">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Artificial Intelligence &amp; Coding Trainer</h3>
                             <span class="font-mono text-xs text-muted">Jul 2025 — Nov 2025</span>
                         </div>
-                        <p class="font-mono text-xs font-medium text-accent mb-3">LPD Yayasan Pinbuk Indonesia</p>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">LPD Yayasan Pinbuk Indonesia · Jakarta</p>
                         <p class="text-sm text-muted leading-relaxed">
-                            Mengajar kurikulum Koding dan AI kepada guru-guru. Memimpin evaluasi pembelajaran secara blended (In 1, On-the-Job Training, In 2) untuk meningkatkan kualitas instruksional.
+                            Menyampaikan pelatihan intensif Koding dan AI kepada 30 pendidik di 6 lokasi pelatihan. Mengevaluasi 180 Jam Pelajaran (blended In-Service &amp; On-the-Job) hingga mencapai tingkat keberhasilan program 100% di 4 SD dan 2 SMP.
                         </p>
                     </article>
 
-                    <!-- Item 3 -->
+                    <!-- Item 4: Yayasan PINBUK Tech Lead -->
                     <article class="py-8 group">
                         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
-                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">IT Pro &amp; Database Analyst</h3>
-                            <span class="font-mono text-xs text-muted">Aug 2019 — Saat Ini</span>
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Full-Stack Developer &amp; Technical Lead</h3>
+                            <span class="font-mono text-xs text-muted">Agu 2019 — Jul 2026</span>
                         </div>
-                        <p class="font-mono text-xs font-medium text-accent mb-3">Yayasan Pinbuk Indonesia</p>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">Yayasan PINBUK Indonesia · Jakarta</p>
                         <p class="text-sm text-muted leading-relaxed">
-                            Mengelola dan menganalisis 72 database institusi keuangan syariah (LKMS/BMT) di seluruh Indonesia. Konsultasi aplikasi keuangan serta mementori UMKM dalam Digital Marketing.
+                            Merancang dan men-deploy 7 platform web terintegrasi berbasis Laravel &amp; Filament, mengelola server produksi, mengintegrasikan payment gateway DOKU, Midtrans, dan Jokul Checkout, serta mengotomasi alur kerja organisasi via Discord (MEE6 &amp; Carl-bot). Mengelola 72 database institusi LKMS/BMT di seluruh Indonesia serta mementori UMKM dalam pemasaran digital.
                         </p>
                     </article>
 
-                    <!-- Item 4 -->
+                    <!-- Item 5: PT USSI -->
                     <article class="py-8 group">
                         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
-                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Database &amp; Network Admin</h3>
+                            <h3 class="text-xl font-bold group-hover:text-accent transition-colors">Database Analyst &amp; IT Support Specialist</h3>
                             <span class="font-mono text-xs text-muted">Mei 2018 — Jul 2019</span>
                         </div>
-                        <p class="font-mono text-xs font-medium text-accent mb-3">PT USSI Solusi Bisnis Komunitas</p>
+                        <p class="font-mono text-xs font-medium text-accent mb-3">PT USSI Solusi Bisnis Komunitas · Bandung</p>
                         <p class="text-sm text-muted leading-relaxed">
-                            Mensetup jaringan infrastruktur aplikasi Mini Bank Sekolah dan mengeksekusi analisis pada 27 database institusi pendidikan dengan perintah SQL untuk pemeliharaan tingkat lanjut.
+                            Menganalisis dan mengoptimalkan perintah SQL pada 27 database institusi pendidikan serta membangun infrastruktur jaringan aplikasi Mini Bank Sekolah di 27 lembaga mitra.
                         </p>
                     </article>
                 </div>
@@ -495,9 +536,13 @@
                     <div>
                         <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Pendidikan Formal</span>
                         <h3 class="text-2xl font-bold mt-3">S1 Teknik Informatika</h3>
-                        <p class="text-sm font-medium text-accent mt-1">Universitas Indraprasta PGRI</p>
+                        <p class="text-sm font-medium text-accent mt-1">Universitas Indraprasta PGRI · Jakarta</p>
+                        <p class="text-xs text-muted leading-relaxed mt-5 pt-4 border-t border-hairline">
+                            <span class="font-mono uppercase text-[10px] block mb-1 text-[var(--ink)]">Skripsi</span>
+                            Sistem Pendukung Keputusan Penentuan Produk Kue Terbaik Menggunakan Metode Weighted Product pada CV. Antaboga Kharisma.
+                        </p>
                     </div>
-                    <div class="mt-8 pt-5 border-t border-hairline flex items-center justify-between font-mono text-xs">
+                    <div class="mt-6 pt-5 border-t border-hairline flex items-center justify-between font-mono text-xs">
                         <span class="text-muted">LULUS 2024</span>
                         <span class="px-2.5 py-1 bg-accent-soft text-accent font-semibold">GPA 3.74 / 4.00</span>
                     </div>
@@ -505,7 +550,7 @@
 
                 <!-- Certifications List -->
                 <div class="lg:col-span-7 border border-hairline surface p-7">
-                    <span class="font-mono text-[11px] uppercase tracking-wider text-muted block mb-5">Pelatihan &amp; Workshop</span>
+                    <span class="font-mono text-[11px] uppercase tracking-wider text-muted block mb-5">Sertifikasi &amp; Workshop</span>
                     <ul class="divide-y divide-[var(--border)] text-sm">
                         <li class="py-3 flex items-baseline justify-between gap-4">
                             <span class="font-medium">Vibe Coding Experiment &amp; Community Workshop</span>
@@ -516,7 +561,7 @@
                             <span class="font-mono text-xs text-muted shrink-0">2026</span>
                         </li>
                         <li class="py-3 flex items-baseline justify-between gap-4">
-                            <span class="font-medium">Bimtek Guru Koding &amp; AI — KEMENDIKDASMEN</span>
+                            <span class="font-medium">AI Trainer — Kemendikdasmen</span>
                             <span class="font-mono text-xs text-muted shrink-0">2025</span>
                         </li>
                         <li class="py-3 flex items-baseline justify-between gap-4">
@@ -524,11 +569,11 @@
                             <span class="font-mono text-xs text-muted shrink-0">2025</span>
                         </li>
                         <li class="py-3 flex items-baseline justify-between gap-4">
-                            <span class="font-medium">Junior Network Administrator Certification</span>
+                            <span class="font-medium">Halal Supervisor — BPJPH</span>
                             <span class="font-mono text-xs text-muted shrink-0">2024</span>
                         </li>
                         <li class="py-3 flex items-baseline justify-between gap-4">
-                            <span class="font-medium">Halal Supervisor — Halal Product Assurance</span>
+                            <span class="font-medium">Junior Network Administrator</span>
                             <span class="font-mono text-xs text-muted shrink-0">2024</span>
                         </li>
                         <li class="pt-3 flex items-baseline justify-between gap-4">
@@ -548,13 +593,20 @@
                 <div class="max-w-xl">
                     <p class="font-mono text-xs text-accent font-semibold tracking-wider uppercase mb-3">04 / Inisiasi Kolaborasi</p>
                     <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">Mari Berkolaborasi.</h2>
-                    <p class="text-sm sm:text-base text-muted leading-relaxed">
-                        Ada sistem yang ingin dibangun bersama, kebutuhan konsultasi arsitektur data, atau ingin berdiskusi soal koding, AI, dan pendidikan? Langsung sapa saya.
+                    <p class="text-sm sm:text-base text-muted leading-relaxed mb-6">
+                        Ada sistem web atau mobile yang ingin dibangun, kebutuhan dukungan implementasi &amp; audit data, atau diskusi seputar Koding &amp; AI? Langsung hubungi saya.
                     </p>
+                    <div class="flex flex-wrap items-center gap-4 font-mono text-xs">
+                        <a href="https://linkedin.com/in/ilhamaminudin" target="_blank" class="text-accent hover:underline">LinkedIn ↗</a>
+                        <span class="text-muted opacity-40">·</span>
+                        <a href="https://github.com/ilhvn-jnrd" target="_blank" class="text-accent hover:underline">GitHub ↗</a>
+                        <span class="text-muted opacity-40">·</span>
+                        <span class="text-muted">(+62) 814-1414-6403</span>
+                    </div>
                 </div>
 
                 <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0 min-w-[240px]">
-                    <a href="https://wa.me/6285172080198" target="_blank" class="px-6 py-3.5 font-mono text-xs font-semibold tracking-wider uppercase text-center transition-opacity hover:opacity-90" style="background-color: var(--ink); color: var(--bg);">
+                    <a href="https://wa.me/6281414146403" target="_blank" class="px-6 py-3.5 font-mono text-xs font-semibold tracking-wider uppercase text-center transition-opacity hover:opacity-90" style="background-color: var(--ink); color: var(--bg);">
                         WhatsApp Langsung ↗
                     </a>
                     <div class="flex border border-hairline surface">
@@ -573,8 +625,10 @@
     <!-- ================= FOOTER ================= -->
     <footer class="border-t border-hairline py-8">
         <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-muted">
-            <p>© 2026 Ilham Januar A. — Inspired by Ahmad Rifa'i Rif'an.</p>
-            <div class="flex items-center gap-6">
+            <p>© 2026 Ilham Januar Aminudin — Inspired by Ahmad Rifa'i Rif'an.</p>
+            <div class="flex flex-wrap items-center gap-5">
+                <a href="https://linkedin.com/in/ilhamaminudin" target="_blank" class="hover:text-[var(--ink)] transition-colors">LinkedIn</a>
+                <a href="https://github.com/ilhvn-jnrd" target="_blank" class="hover:text-[var(--ink)] transition-colors">GitHub</a>
                 <a href="manual.html" class="hover:text-[var(--ink)] transition-colors">User Manual</a>
                 <a href="ar-rahman.html" class="hover:text-[var(--ink)] transition-colors">Refleksi</a>
                 <button onclick="openCommandPalette()" class="hover:text-[var(--ink)] transition-colors">⌘K Menu</button>
@@ -624,97 +678,127 @@
 
     <!-- ================= SCRIPTS ================= -->
     <script>
-        // 1. PROJECT DATA
+        // 1. PROJECT DATA (SYNCED WITH LATEST CV)
         const projects = [
             {
                 id: "01",
+                title: "SISKOP — Sistem Koperasi Syariah",
+                domain: "siskop.pinbuk.id",
+                url: "https://siskop.pinbuk.id",
+                category: "enterprise",
+                categoryLabel: "Enterprise & BMT",
+                desc: "Platform manajemen Koperasi Syariah berbasis web untuk digitalisasi akuntansi koperasi, simpanan, administrasi anggota, dan pelaporan kelembagaan.",
+                tags: ["Sharia Cooperative", "Accounting", "Laravel"]
+            },
+            {
+                id: "02",
+                title: "Membership & Lifestyle Mobile App",
+                domain: "Cross-Platform Mobile",
+                url: null,
+                category: "mobile",
+                categoryLabel: "Mobile & Bot",
+                desc: "Aplikasi mobile keanggotaan all-in-one yang mencakup jadwal sholat, Al-Qur'an, pelacakan kebiasaan harian, manajemen keuangan pribadi, dan modul komunitas.",
+                tags: ["Mobile App", "Finance & Habit", "Community"]
+            },
+            {
+                id: "03",
                 title: "Ticketing System",
                 domain: "tickets.pinbuk.id",
                 url: null,
                 category: "enterprise",
                 categoryLabel: "Enterprise & BMT",
-                desc: "Sistem layanan pelanggan berbasis tiket terintegrasi WhatsApp, dilengkapi panel admin untuk kontrol resolusi komplain efisien.",
-                tags: ["WhatsApp API", "Helpdesk", "Admin Panel"]
+                desc: "Sistem layanan pelanggan berbasis tiket terintegrasi WhatsApp, dilengkapi panel admin Laravel & Filament untuk kontrol resolusi komplain efisien.",
+                tags: ["Laravel & Filament", "WhatsApp API", "Helpdesk"]
             },
             {
-                id: "02",
-                title: "Learning Management",
+                id: "04",
+                title: "Learning Management System",
                 domain: "institute.pinbuk.id",
                 url: "https://institute.pinbuk.id",
                 category: "edtech",
                 categoryLabel: "EdTech & AI",
-                desc: "Platform LMS untuk kursus online dan offline, mendukung ekosistem pendidikan digital dengan integrasi payment gateway.",
-                tags: ["LMS", "Midtrans", "Blended Learning"]
+                desc: "Platform LMS untuk kursus online dan offline, terintegrasi payment gateway enterprise (DOKU, Midtrans, Jokul Checkout) untuk transaksi GoPay dan Bank Transfer.",
+                tags: ["LMS", "DOKU / Midtrans / Jokul", "Blended Learning"]
             },
             {
-                id: "03",
+                id: "05",
                 title: "Performance Dashboard",
                 domain: "kinerja.pinbuk.id",
                 url: null,
                 category: "enterprise",
                 categoryLabel: "Enterprise & BMT",
-                desc: "Sistem pelacakan kinerja personel lembaga. Mendukung penginputan metrik OKR (Objectives and Key Results) secara real-time.",
-                tags: ["OKR Tracking", "Analytics", "Reporting"]
+                desc: "Sistem pelacakan proyek dan metrik OKR organisasi yang terintegrasi dengan Discord (MEE6 & Carl-bot) untuk mengotomasi alur kerja lintas departemen.",
+                tags: ["OKR Tracking", "Discord Bots", "Workflow Automation"]
             },
             {
-                id: "04",
+                id: "06",
                 title: "Affiliate Database",
                 domain: "sahabat.pinbuk.id",
                 url: null,
                 category: "enterprise",
                 categoryLabel: "Enterprise & BMT",
-                desc: "Sistem basis data terpusat untuk mendata, memetakan, dan mengelola informasi kader serta entitas afiliasi lembaga.",
-                tags: ["Centralized DB", "Data Mapping", "CRM"]
+                desc: "Sistem basis data terpusat untuk mendata, memetakan, dan mengelola informasi kader serta entitas afiliasi lembaga secara terstruktur.",
+                tags: ["Centralized DB", "Laravel", "Data Mapping"]
             },
             {
-                id: "05",
+                id: "07",
                 title: "Evaluation Portal",
                 domain: "feedback.pinbuk.id",
                 url: null,
                 category: "edtech",
                 categoryLabel: "EdTech & AI",
-                desc: "Sistem penilaian digital khusus untuk mengumpulkan feedback, evaluasi program pelatihan, dan analisis kepuasan peserta otomatis.",
+                desc: "Sistem penilaian digital khusus untuk mengumpulkan feedback, evaluasi program pelatihan, dan analisis kepuasan peserta secara otomatis.",
                 tags: ["Survey Engine", "Auto Analysis", "Training QA"]
             },
             {
-                id: "06",
+                id: "08",
                 title: "Finance Uploader",
                 domain: "finance.pinbuk.id",
                 url: null,
                 category: "enterprise",
                 categoryLabel: "Enterprise & BMT",
-                desc: "Platform operasional keuangan yang memudahkan alur kerja sistematis untuk unggah, catat, dan verifikasi bukti pembayaran.",
+                desc: "Platform operasional keuangan yang memudahkan alur kerja sistematis untuk unggah, pencatatan, dan verifikasi bukti pembayaran lembaga.",
                 tags: ["Finance Ops", "Verification Flow", "Audit Trail"]
             },
             {
-                id: "07",
+                id: "09",
                 title: "Muslim Daily App",
                 domain: "yaumiyah.pinbuk.id",
                 url: "https://yaumiyah.pinbuk.id",
                 category: "enterprise",
-                categoryLabel: "Productivity",
-                desc: "Aplikasi pencatatan produktivitas dan pelacakan rutinitas harian (yaumiyah) untuk monitoring aktivitas spiritual terstruktur.",
-                tags: ["Habit Tracker", "Web App", "Personal Monitoring"]
+                categoryLabel: "Enterprise & BMT",
+                desc: "Aplikasi pencatatan produktivitas dan pelacakan rutinitas harian (yaumiyah) untuk monitoring aktivitas spiritual secara terstruktur.",
+                tags: ["Habit Tracker", "Laravel", "Web App"]
             },
             {
-                id: "08",
-                title: "Kids Educational AI",
+                id: "10",
+                title: "Teman Pintar — AI Chatbot Anak",
                 domain: "chatbot-anak.vercel.app",
                 url: "https://chatbot-anak.vercel.app/",
                 category: "edtech",
                 categoryLabel: "EdTech & AI",
-                desc: "Asisten chatbot cerdas berbasis AI yang dirancang khusus untuk menciptakan lingkungan belajar interaktif bagi anak-anak.",
-                tags: ["Generative AI", "EdTech", "Child-Safe UX"]
+                desc: "Asisten chatbot edukasi berbasis Generative AI dengan prompt engineering khusus untuk menjaga persona belajar yang ceria dan ramah anak.",
+                tags: ["Generative AI", "Prompt Engineering", "Vercel"]
             },
             {
-                id: "09",
+                id: "11",
+                title: "Telegram Financial Tracker Bot",
+                domain: "Telegram Bot API",
+                url: null,
+                category: "mobile",
+                categoryLabel: "Mobile & Bot",
+                desc: "Bot Telegram otomatis untuk mencatat, mengategorikan, dan mengelola rekam jejak keuangan pribadi secara instan langsung dari jendela chat.",
+                tags: ["Telegram Bot", "Automation", "Personal Finance"]
+            },
+            {
+                id: "12",
                 title: "IDD Translink Portal",
                 domain: "iddtranslink.com",
                 url: "https://iddtranslink.com",
                 category: "logistics",
                 categoryLabel: "Logistik Internasional",
                 desc: "Portal Company Profile penyedia logistik internasional. Dilengkapi modul jadwal layanan Export/Import & showcase Logistik Halal.",
-                tags: ["HexaStack Client", "Export/Import", "Halal Logistics"]
+                tags: ["Company Profile", "Export/Import", "Halal Logistics"]
             }
         ];
 
@@ -759,7 +843,7 @@
             document.getElementById('modalFooter').innerHTML = p.url
                 ? `<button onclick="closeProjectModal()" class="px-4 py-2 border border-hairline font-mono text-xs">Tutup</button>
                    <a href="${p.url}" target="_blank" class="px-4 py-2 font-mono text-xs font-semibold" style="background-color: var(--ink); color: var(--bg);">Kunjungi Live App ↗</a>`
-                : `<span class="font-mono text-xs text-muted mr-auto self-center">Akses Internal Lembaga</span>
+                : `<span class="font-mono text-xs text-muted mr-auto self-center">Akses Internal / Produksi</span>
                    <button onclick="closeProjectModal()" class="px-4 py-2 font-mono text-xs font-semibold" style="background-color: var(--ink); color: var(--bg);">Tutup</button>`;
             const modal = document.getElementById('projectModal');
             modal.classList.remove('hidden');
@@ -781,11 +865,12 @@
         }
 
         const terminalCommands = {
-            help: "Perintah tersedia: whoami, stack, projects, contact, manual, clear",
-            whoami: "Ilham Januar A. (Jnxr) — Fullstack Developer, Database Analyst, Founder HexaStack Studio, dan Trainer Koding & AI.",
-            stack: "Laravel, Filament, Python, Database System, Generative AI, Tailwind CSS, REST API, React, Vue.js, Node.js, Mobile Dev.",
-            projects: "9 sistem produksi aktif (PINBUK Ecosystem, Teman Pintar AI, IDD Translink). Scroll ke section 01 untuk detail.",
-            contact: "WhatsApp: +62 851-7208-0198 | Email: ilhamjanuaraminudin@gmail.com",
+            help: "Perintah tersedia: whoami, stack, ops, projects, contact, manual, clear",
+            whoami: "Ilham Januar Aminudin — 6+ tahun di Full-Stack & Mobile Dev, Enterprise App Support (SFA/IDS), Database Analyst, dan AI Trainer.",
+            stack: "Laravel, Filament, Python, SQL, JavaScript, Mobile App Dev, DOKU/Midtrans/Jokul, Discord Bots, Generative AI.",
+            ops: "Jira (CR & Bug Specs), Release Form Docs, QA SFA/IDS/Mobile, Server/Storage/Background Jobs & Log Monitoring, Git (git pull), GitHub Actions, AWS Cloud.",
+            projects: "12 sistem & aplikasi (SISKOP, Mobile Membership App, 7 ekosistem web PINBUK, Teman Pintar AI, Telegram Finance Bot, IDD Translink).",
+            contact: "WA: (+62) 814-1414-6403 | Email: ilhamjanuaraminudin@gmail.com | LinkedIn: /in/ilhamaminudin | GitHub: /ilhvn-jnrd",
             manual: "Membuka User Manual..."
         };
 
@@ -812,12 +897,15 @@
 
         // 3. COMMAND PALETTE (CTRL+K)
         const commandItems = [
-            { label: "01 / Karya & Sistem", shortcut: "#proyek", action: () => location.href = "#proyek" },
+            { label: "00 / Kapabilitas Teknis", shortcut: "#keahlian", action: () => location.href = "#keahlian" },
+            { label: "01 / Karya & Sistem (12)", shortcut: "#proyek", action: () => location.href = "#proyek" },
             { label: "01B / Bedah Arsitektur", shortcut: "#arsitektur", action: () => location.href = "#arsitektur" },
             { label: "02 / Jejak Profesional", shortcut: "#pengalaman", action: () => location.href = "#pengalaman" },
             { label: "03 / Pendidikan & Sertifikasi", shortcut: "#sertifikasi", action: () => location.href = "#sertifikasi" },
             { label: "04 / Baca User Manual", shortcut: "manual.html", action: () => location.href = "manual.html" },
             { label: "05 / Halaman Refleksi", shortcut: "ar-rahman.html", action: () => location.href = "ar-rahman.html" },
+            { label: "Buka LinkedIn", shortcut: "LINKEDIN", action: () => window.open("https://linkedin.com/in/ilhamaminudin", "_blank") },
+            { label: "Buka GitHub", shortcut: "GITHUB", action: () => window.open("https://github.com/ilhvn-jnrd", "_blank") },
             { label: "Unduh CV (PDF)", shortcut: "cv.pdf", action: () => window.open("cv.pdf", "_blank") },
             { label: "Salin Alamat Email", shortcut: "COPY", action: () => copyEmail() },
             { label: "Ganti Tema Siang / Malam", shortcut: "THEME", action: () => toggleTheme() }
@@ -918,46 +1006,60 @@
         // 6. ARCHITECTURE CASE STUDIES (SCHEMATIC BLUEPRINT)
         const archCases = [
             {
-                title: "TICKETING SYSTEM — tickets.pinbuk.id",
-                meta: "LARAVEL · WHATSAPP GATEWAY · STATE MACHINE",
+                title: "ENTERPRISE SUPPORT & RELEASE OPS — SFA / IDS / MOBILE",
+                meta: "JIRA CR & BUGS · RELEASE FORM · GIT SYNC · INFRA MONITORING",
                 nodes: [
-                    { label: "PELAPOR", sub: "Form / WA Masuk" },
-                    { label: "API GATEWAY", sub: "Validasi & Routing" },
-                    { label: "TICKET ENGINE", sub: "Queue & SLA State" },
-                    { label: "ADMIN PANEL", sub: "Resolusi & Log" },
-                    { label: "WA NOTIFIER", sub: "Update Real-time" }
+                    { label: "BUG / CR", sub: "SFA · IDS · Mobile" },
+                    { label: "TRIAGE & QA", sub: "Repro & Verifikasi" },
+                    { label: "JIRA SPECS", sub: "Eskalasi Dev Team" },
+                    { label: "RELEASE OPS", sub: "Release Form & Git" },
+                    { label: "MONITORING", sub: "Server · Jobs · Log" }
                 ],
-                challenge: "Laporan kendala sebelumnya tersebar di chat personal sehingga sulit dilacak, rawan terlewat, dan tidak memiliki riwayat penyelesaian yang terukur.",
-                decision: "Membangun alur tiket terpusat berbasis status (Open → In Progress → Resolved) yang langsung terhubung ke API WhatsApp untuk notifikasi otomatis dua arah.",
-                impact: "Seluruh komplain tercatat rapi dalam satu panel kendali, waktu respons tim lebih terukur, dan pelapor mendapat pembaruan status tanpa perlu menanyakan ulang."
+                challenge: "Insiden di aplikasi distribusi skala enterprise (SFA, IDS, dan Mobile) menuntut pelacakan bug yang presisi, dokumentasi perubahan yang rapi, serta koordinasi cepat agar operasional tidak terhenti.",
+                decision: "Menstandarkan alur kerja mulai dari reproduksi bug terverifikasi, penulisan spesifikasi CR/Bug di Jira, pencatatan Release Form, sinkronisasi environment via git pull, hingga audit rutin server, storage, background jobs, dan log.",
+                impact: "Proses rollout produksi menjadi lebih terukur dan terdokumentasi rapi, mempercepat resolusi hotfix bersama tim developer, serta meminimalkan potensi downtime operasional."
             },
             {
-                title: "LEARNING MANAGEMENT — institute.pinbuk.id",
-                meta: "LMS · PAYMENT GATEWAY · BLENDED LEARNING",
+                title: "MULTI-GATEWAY LMS & SISKOP — institute & siskop.pinbuk.id",
+                meta: "LARAVEL · FILAMENT · DOKU · MIDTRANS · JOKUL CHECKOUT",
                 nodes: [
-                    { label: "PESERTA", sub: "Katalog Pelatihan" },
-                    { label: "CHECKOUT", sub: "Invoice Generator" },
-                    { label: "PAYMENT API", sub: "Webhook Callback" },
-                    { label: "ENROLLMENT", sub: "Auto-Activate" },
-                    { label: "MODUL LMS", sub: "Online & Offline" }
+                    { label: "PENGGUNA", sub: "LMS / Koperasi" },
+                    { label: "CHECKOUT", sub: "GoPay & Transfer" },
+                    { label: "PAYMENT API", sub: "DOKU/Midtrans/Jokul" },
+                    { label: "WEBHOOK", sub: "Auto-Reconcile" },
+                    { label: "AKTIVASI", sub: "Kelas / Ledger" }
                 ],
-                challenge: "Pendaftaran kursus dan verifikasi bukti transfer secara manual menghambat aktivasi peserta saat volume pendaftar meningkat menjelang jadwal pelatihan.",
-                decision: "Mengintegrasikan payment gateway dengan webhook otomatis untuk memvalidasi pembayaran dan membuka akses kelas secara instan tanpa intervensi admin.",
-                impact: "Proses pendaftaran hingga akses materi berjalan otomatis 24/7 serta mendukung pengelolaan kelas hybrid (online dan tatap muka) dalam satu ekosistem."
+                challenge: "Verifikasi pembayaran manual menghambat aktivasi peserta pelatihan dan pencatatan transaksi keuangan koperasi ketika volume transaksi meningkat.",
+                decision: "Mengintegrasikan API dan webhook enterprise payment gateway (DOKU, Midtrans, dan Jokul Checkout) dengan validasi callback otomatis ke sistem Laravel & Filament.",
+                impact: "Transaksi GoPay maupun Bank Transfer terverifikasi instan 24/7 tanpa bottleneck manual serta langsung tercatat rapi dalam sistem operasional."
+            },
+            {
+                title: "ORGANIZATIONAL WORKFLOW & BOT — kinerja & tickets.pinbuk.id",
+                meta: "LARAVEL · DISCORD (MEE6 / CARL-BOT) · WHATSAPP API",
+                nodes: [
+                    { label: "INPUT TUGAS", sub: "OKR / Tiket WA" },
+                    { label: "CORE ENGINE", sub: "Status & SLA" },
+                    { label: "BOT LAYER", sub: "Discord & WA API" },
+                    { label: "TIM DIVISI", sub: "Notifikasi Auto" },
+                    { label: "AUDIT LOG", sub: "Sertifikasi & KPI" }
+                ],
+                challenge: "Koordinasi lintas departemen, pemantauan proyek, dan layanan komplain sering tercecer di percakapan informal tanpa riwayat status yang jelas.",
+                decision: "Menghubungkan kinerja.pinbuk.id dengan automasi Discord (MEE6 dan Carl-bot) serta mengintegrasikan tickets.pinbuk.id dengan notifikasi WhatsApp untuk menjaga visibilitas proses.",
+                impact: "Alur sertifikasi bisnis, pelacakan OKR, dan resolusi komplain berjalan terpusat dengan waktu respons tim yang jauh lebih terukur."
             },
             {
                 title: "MULTI-INSTITUTION DATA — 72 LKMS / BMT",
-                meta: "SQL ANALYTICS · DATA INTEGRITY · AUDIT LAYER",
+                meta: "SQL ANALYTICS · MIGRATION · DATA INTEGRITY",
                 nodes: [
                     { label: "72 NODE BMT", sub: "Transaksi Harian" },
                     { label: "SQL AUDIT", sub: "Deteksi Anomali" },
-                    { label: "NORMALISASI", sub: "Migrasi & Patch" },
-                    { label: "VERIFIKASI", sub: "Rekonsiliasi Saldo" },
-                    { label: "LAPORAN", sub: "Data Siap Pakai" }
+                    { label: "MIGRASI", sub: "Input & Perbaikan" },
+                    { label: "VERIFIKASI", sub: "Konsistensi Data" },
+                    { label: "EKOSISTEM", sub: "Operasional Stabil" }
                 ],
-                challenge: "Mengelola puluhan basis data lembaga keuangan syariah yang tersebar menuntut ketelitian tinggi karena satu kesalahan relasi dapat memengaruhi akurasi pencatatan keuangan.",
-                decision: "Menerapkan skrip kueri SQL terstandar untuk pemeliharaan, audit anomali data berkala, serta prosedur verifikasi sebelum eksekusi perubahan di level produksi.",
-                impact: "Konsistensi dan integritas 72 basis data lembaga tetap terjaga dengan minim gangguan operasional serta mempercepat proses asistensi teknis bagi mitra."
+                challenge: "Mengelola 72 basis data lembaga keuangan mikro syariah (LKMS/BMT) di berbagai wilayah menuntut ketelitian SQL tingkat tinggi untuk menjaga akurasi finansial.",
+                decision: "Menjalankan kueri SQL terstandar untuk migrasi, input massal, perbaikan anomali, serta konsultasi arsitektur aplikasi keuangan bagi setiap lembaga mitra.",
+                impact: "Integritas data di 72 lembaga keuangan syariah terjaga konsisten dan mendukung operasional harian serta pendampingan digitalisasi UMKM."
             }
         ];
 
@@ -1016,7 +1118,7 @@
 
         // Developer Console Note
         console.log("%c ILHVN.JNRD // SYSTEM INSPECTOR ", "background: #141413; color: #F6F5F0; font-size: 13px; font-weight: bold; padding: 4px 8px; font-family: monospace;");
-        console.log("%cTerima kasih sudah mengintip ke balik layar. Jika Anda mencari engineer yang peduli pada struktur, data, dan detail — mari berkolaborasi.\nEmail: ilhamjanuaraminudin@gmail.com", "color: #1644D1; font-size: 12px; font-family: monospace; line-height: 1.6;");
+        console.log("%cTerima kasih sudah mengintip ke balik layar. Jika Anda mencari engineer yang peduli pada struktur, data, dan stabilitas produksi — mari berkolaborasi.\nEmail: ilhamjanuaraminudin@gmail.com | LinkedIn: linkedin.com/in/ilhamaminudin", "color: #1644D1; font-size: 12px; font-family: monospace; line-height: 1.6;");
     </script>
 </body>
 </html>
